@@ -1,0 +1,18 @@
+.hero {
+  padding: calc(var(--nav-h) + var(--ticker-h) + var(--space-12)) 0 var(--space-8);
+  background: var(--maroon-800);
+  color: var(--cream-100);
+}
+.eyebrow {
+  color: var(--yellow-500);
+}
+.title {
+  margin-top: var(--space-3);
+  font-size: var(--fs-hero);
+  text-shadow: 0 6px 0 var(--maroon-950);
+}
+.sub {
+  max-width: 56ch;
+  margin-top: var(--space-4);
+  opacity: 0.85;
+}
