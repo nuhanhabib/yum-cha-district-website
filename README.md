@@ -8,8 +8,14 @@ Built with **Next.js (App Router)**, **MongoDB (Mongoose)** and **Framer Motion*
 
 ```bash
 npm install
-cp .env.example .env.local   # add your MongoDB connection string
+cp .env.example .env.local   # add MONGODB_URI and AUTH_SECRET
 npm run dev
+```
+
+`AUTH_SECRET` signs the login cookie. Generate one with:
+
+```bash
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
 
 Open http://localhost:3000.
@@ -44,6 +50,6 @@ public/images/       Dish + interior photography
 - [x] Part 3 — Menu (flip-book menu + full filterable menu)
 - [x] Part 4 — "Set your table" plate builder
 - [x] Part 5 — Brands & news
-- [ ] Part 6 — Customer accounts & profile
+- [x] Part 6 — Customer accounts & profile
 - [ ] Part 7 — Admin dashboard (menu, branches, hours, news)
 - [ ] Part 8 — Polish, SEO, performance, deploy

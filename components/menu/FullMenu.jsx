@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { toggleFavorite } from "@/lib/actions/account";
 import { AnimatePresence, motion } from "framer-motion";
 import DishArt from "@/components/DishArt";
 import { formatPrice } from "@/data/menu";
@@ -13,7 +15,17 @@ const FILTERS = [
   { id: "veg", label: "Veg", test: (d) => d.veg },
 ];
 
-export default function FullMenu({ categories, items, vatNote }) {
+export default function FullMenu({ categories, items, vatNote, favorites = [], loggedIn = false }) {
+  const router = useRouter();
+  const [favs, setFavs] = useState(favorites);
+  const heart = async (slug) => {
+    if (!loggedIn) return router.push("/login?next=/menu");
+    // optimistic: flip it now, then sync with the server
+    setFavs((f) => (f.includes(slug) ? f.filter((s) => s !== slug) : [...f, slug]));
+    const res = await toggleFavorite(slug);
+    if (res?.favorites) setFavs(res.favorites);
+    else if (res?.error === "signin") router.push("/login?next=/menu");
+  };
   const [query, setQuery] = useState("");
   const [active, setActive] = useState([]);
   const [current, setCurrent] = useState(categories[0]?.id);
@@ -145,6 +157,14 @@ export default function FullMenu({ categories, items, vatNote }) {
                     transition={{ duration: 0.25 }}
                     className={styles.item}
                   >
+                    <button
+                      className={`${styles.heart} ${favs.includes(d.slug) ? styles.hearted : ""}`}
+                      onClick={() => heart(d.slug)}
+                      aria-pressed={favs.includes(d.slug)}
+                      aria-label={favs.includes(d.slug) ? `Remove ${d.name} from favourites` : `Add ${d.name} to favourites`}
+                    >
+                      {favs.includes(d.slug) ? "♥" : "♡"}
+                    </button>
                     <div className={styles.thumb}>
                       <DishArt dish={d} size={84} />
                     </div>
