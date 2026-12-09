@@ -47,8 +47,11 @@ export default function Locations() {
                   Directions ↗
                 </a>
               </div>
-              <a href={b.facebook} target="_blank" rel="noopener noreferrer" className={styles.fb}>
-                Message us on Facebook →
+              <a href="/book" className={styles.fb}>
+                Book a table →
+              </a>{" "}
+              <a href={b.facebook} target="_blank" rel="noopener noreferrer" className={styles.fb} style={{ marginLeft: 16 }}>
+                Facebook →
               </a>
 
               <span className={styles.bigName} aria-hidden="true">

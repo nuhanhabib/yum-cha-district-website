@@ -14,8 +14,8 @@ export default function Footer() {
         <h2 className={styles.headline}>
           Let&apos;s raise a cup of <span className="text-yellow">tea</span> together.
         </h2>
-        <Link href="/menu" className="btn btn-primary">
-          Open the menu
+        <Link href="/book" className="btn btn-primary">
+          Book a table
         </Link>
       </div>
 

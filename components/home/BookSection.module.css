@@ -1,0 +1,14 @@
+.book {
+  background: var(--cream-100);
+}
+.head {
+  margin-bottom: var(--space-8);
+}
+.title {
+  margin: var(--space-3) 0 var(--space-2);
+  font-size: var(--fs-2xl);
+  color: var(--maroon-800);
+}
+.head p {
+  color: var(--ink-soft);
+}

@@ -75,44 +75,6 @@
   box-shadow: 0 4px 0 var(--maroon-900);
 }
 
-.signin {
-  padding: 8px 12px;
-  font-size: var(--fs-sm);
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  color: var(--maroon-800);
-  border-bottom: 2px solid transparent;
-  transition: border-color var(--dur-fast);
-}
-.signin:hover {
-  border-color: var(--yellow-500);
-}
-.account {
-  width: 40px;
-  height: 40px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--maroon-800);
-  color: var(--yellow-500);
-  font-family: var(--font-display);
-  font-size: 18px;
-  box-shadow: 0 0 0 3px var(--yellow-500);
-  transition: transform var(--dur-fast);
-}
-.account:hover {
-  transform: scale(1.08);
-}
-.drawerAccount {
-  grid-column: 1 / -1;
-  padding: 12px 16px;
-  border-radius: var(--radius-pill);
-  background: var(--yellow-500);
-  color: var(--maroon-900);
-  font-weight: 800;
-  text-align: center;
-}
-
 .burger {
   display: none;
   width: 44px;
@@ -195,6 +157,16 @@
   border-top: 1px solid rgb(255 255 255 / 0.12);
   padding-top: var(--space-6);
 }
+.drawerBook {
+  grid-column: 1 / -1;
+  padding: 14px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--yellow-500);
+  color: var(--maroon-900);
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
 .drawerCall {
   display: flex;
   flex-direction: column;
@@ -219,8 +191,7 @@
   }
 }
 @media (max-width: 480px) {
-  .cta,
-  .signin {
+  .cta {
     display: none;
   }
 }
