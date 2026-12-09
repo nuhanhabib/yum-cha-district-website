@@ -22,7 +22,7 @@ app/                 Routes (App Router)
   globals.css        Design tokens + shared styles
   page.js            Home
   styleguide/        Internal design-system preview (/styleguide)
-components/          Navbar, Footer, Ticker, IntroSplash, Wordmark
+components/          Navbar, Footer, Logo, BrandPattern, IntroSplash, home/, menu/, booking/
 data/menu.js         Menu seed data (categories + dishes, BDT incl. VAT)
 lib/site.js          Business info: branches, hours, contact, nav
 public/brand/        Logo files
@@ -55,7 +55,6 @@ Opening hours and the last seating time are in `lib/site.js` and `lib/booking.js
 - [x] Part 1 — Setup, design system, intro splash, navbar, footer
 - [x] Part 2 — Home page sections (hero, signatures, about, locations)
 - [x] Part 3 — Menu (flip-book menu + full filterable menu)
-- [x] Part 4 — "Set your table" plate builder
 - [x] Part 5 — Brands & news
 - [x] Part 6 — Table booking form
 - [x] Part 7 — Sitemap, robots, favicon, deploy setup

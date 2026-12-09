@@ -11,9 +11,6 @@
   margin-bottom: var(--space-8);
   color: var(--paper);
 }
-.eyebrow {
-  color: var(--hi);
-}
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-hero);

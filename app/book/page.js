@@ -16,7 +16,7 @@ export default function BookPage() {
       </div>
       <div className="container">
         <div className={styles.head}>
-          <span className={`eyebrow ${styles.eyebrow}`}>Reservations</span>
+          <span className="eyebrow eyebrow-light">Reservations</span>
           <h1 className={styles.title}>
             Book a <span className="text-hi">table.</span>
           </h1>

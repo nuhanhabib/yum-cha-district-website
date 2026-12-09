@@ -38,16 +38,12 @@
   text-transform: uppercase;
   fill: var(--pink-700);
 }
-.badge span {
-  width: 64px;
-  height: 64px;
-  display: grid;
-  place-items: center;
+.badge img {
+  width: 70px;
+  height: 70px;
+  padding: 8px;
   border-radius: 50%;
-  background: var(--pink-800);
-  color: var(--hi);
-  font-family: serif;
-  font-size: 30px;
+  background: var(--pink-600);
 }
 @keyframes spin {
   to {

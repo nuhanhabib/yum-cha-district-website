@@ -8,7 +8,7 @@ import site from "@/lib/site";
 import BrandPattern from "@/components/BrandPattern";
 import styles from "./About.module.css";
 
-const statement = "A modern take on Chinese tea houses.";
+const statement = "Bold Pan-Asian flavours, made for sharing.";
 
 function Counter({ to, suffix = "" }) {
   const ref = useRef(null);
@@ -52,7 +52,7 @@ export default function About() {
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true, margin: "-20% 0px" }}
                 transition={{ duration: 0.4, delay: i * 0.08 }}
-                className={w.toLowerCase().includes("tea") ? styles.hl : undefined}
+                className={w.toLowerCase().includes("pan-asian") ? styles.hl : undefined}
               >
                 {w}{" "}
               </motion.span>
@@ -68,27 +68,28 @@ export default function About() {
                 <textPath href="#about-badge">Est. 2017 · Dhaka · 饮茶区 · Est. 2017 · Dhaka ·</textPath>
               </text>
             </svg>
-            <span>茶</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/symbol-white.svg" alt="" />
           </div>
         </div>
 
         <div className={styles.story}>
           <Reveal>
             <p className={styles.lead}>
-              Since {site.since}, we&apos;ve been bringing the noise, steam and warmth of a Cantonese tea house to Dhaka —
-              with our own twist.
+              Since {site.since}, we&apos;ve been bringing the big, bold flavours of Asia to Dhaka — with our own
+              twist.
             </p>
           </Reveal>
           <Reveal delay={0.1}>
             <p>
-              Our kitchen turns out a wide range of dim sum, from traditional hargao and sui mai to
-              house-made dumplings you won&apos;t find anywhere else. Then we keep going: a full-course Pan-Asian fusion
-              menu, wok-charred plates, bold Naga heat and a few secret recipes we&apos;ll never tell.
+              Chinese, Japanese, Korean and Thai influences meet on one menu: dim sum from traditional hargao to
+              house-made dumplings you won&apos;t find anywhere else, wok-charred beef, Korean bulgogi, Japanese nanban,
+              fiery Naga prawns and a few secret recipes we&apos;ll never tell.
             </p>
           </Reveal>
           <Reveal delay={0.2}>
             <p>
-              Pull up a Windsor chair, pour the tea and order too much. That&apos;s yum cha.
+              Bring your people, fill the table and order too much. That&apos;s the Yum Cha way.
             </p>
           </Reveal>
 

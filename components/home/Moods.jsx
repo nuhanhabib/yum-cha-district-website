@@ -10,7 +10,7 @@ const moods = [
     glyph: "午",
     title: "Lunch dim sum",
     when: "Sat – Thu · from 12 PM",
-    text: "Baskets of hargao, sui mai and cheung fun with a pot of tea. The classic way to yum cha.",
+    text: "Baskets of hargao, sui mai and cheung fun to share around the table. Midday, the dim sum way.",
     tone: "#d8447d",
   },
   {
@@ -28,10 +28,10 @@ const moods = [
     tone: "#e0336f",
   },
   {
-    glyph: "茶",
-    title: "Tea & talk",
+    glyph: "饮",
+    title: "Drinks & bites",
     when: "Afternoons",
-    text: "Thai milk iced tea, lychee or apple-mint iced tea and something crispy to share. Stay a while.",
+    text: "A Thai milk iced tea or a lychee cooler with something crispy on the side — rangoon, tempura, cabbage rolls.",
     tone: "#c64479",
   },
   {
@@ -51,7 +51,7 @@ export default function Moods() {
       <BrandPattern tone="pink" position="right" />
       <div className="container">
         <div className={styles.head}>
-          <span className={`eyebrow ${styles.eyebrow}`}>At Yum Cha</span>
+          <span className="eyebrow eyebrow-light">At Yum Cha</span>
           <h2 className={styles.title}>
             Every visit has a <span className="text-hi">mood.</span>
           </h2>

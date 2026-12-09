@@ -162,7 +162,7 @@ export default function Hero() {
               </defs>
               <text>
                 <textPath href="#hero-ring">
-                  Dim sum · Fire · Steam · Tea · Since 2017 · Dim sum · Fire · Steam · Tea · Since 2017 ·
+                  Dim sum · Wok · Pan-Asian · Since 2017 · Dim sum · Wok · Pan-Asian · Since 2017 ·
                 </textPath>
               </text>
             </svg>
