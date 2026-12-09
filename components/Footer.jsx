@@ -1,6 +1,5 @@
 import Link from "next/link";
 import site from "@/lib/site";
-import Ticker from "./Ticker";
 import Logo from "./Logo";
 import BrandPattern from "./BrandPattern";
 import styles from "./Footer.module.css";
@@ -10,12 +9,11 @@ export default function Footer() {
 
   return (
     <footer className={styles.footer}>
-      <Ticker variant="light" reverse speed={40} />
       <BrandPattern tone="pink" position="right" spin />
 
       <div className={`container ${styles.top}`}>
         <h2 className={styles.headline}>
-          Let&apos;s raise a cup of <span className="text-hi">tea</span> together.
+          Pull up a chair. Let&apos;s <span className="text-hi">eat.</span>
         </h2>
         <Link href="/book" className="btn btn-primary">
           Book a table

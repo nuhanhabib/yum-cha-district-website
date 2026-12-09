@@ -1,7 +1,6 @@
 import Link from "next/link";
 import DishArt from "@/components/DishArt";
 import Press from "@/components/press/Press";
-import Ticker from "@/components/Ticker";
 import BrandPattern from "@/components/BrandPattern";
 import { menu } from "@/data/menu";
 import { news } from "@/data/news";
@@ -24,7 +23,7 @@ export default function BrandsPage() {
       <section className={styles.hero}>
         <BrandPattern tone="pink" position="center" />
         <div className="container above-pattern">
-          <span className={`eyebrow ${styles.eyebrow}`}>Our brands</span>
+          <span className="eyebrow eyebrow-light">Our brands</span>
           <h1 className={styles.title}>
             One family.
             <br />
@@ -49,8 +48,8 @@ export default function BrandsPage() {
             <h2>{ycd.name}</h2>
             <p className={styles.line}>{ycd.line}</p>
             <p className={styles.text}>
-              A modern take on the Cantonese tea house: dim sum from the classics to our own creations, a full Pan-Asian
-              menu and plenty of heat. Two branches in Gulshan and Dhanmondi.
+              Pan-Asian comfort food with Chinese, Japanese, Korean and Thai roots: dim sum from the classics to our own
+              creations, wok-fired plates and plenty of heat. Two branches in Gulshan and Dhanmondi.
             </p>
             <div className={styles.ctas}>
               <Link href="/menu" className="btn btn-primary">
@@ -87,7 +86,6 @@ export default function BrandsPage() {
         </article>
       </section>
 
-      <Ticker variant="light" items={["Yum Cha District", "Since 2017", "Mamagocho", "Since 2024", "Made in Dhaka"]} />
 
       <Press items={news} title="What people are saying" id="press" />
     </>

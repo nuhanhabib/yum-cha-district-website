@@ -1,29 +1,8 @@
 .section {
   position: relative;
-  padding-bottom: var(--space-24);
+  padding-block: var(--space-24);
   background: var(--paper);
   overflow: hidden;
-}
-.marquee {
-  overflow: hidden;
-  padding-block: var(--space-12) var(--space-8);
-  white-space: nowrap;
-}
-.marquee span {
-  display: inline-block;
-  font-family: var(--font-display);
-  font-size: clamp(3.5rem, 10vw, 9rem);
-  line-height: 1;
-  text-transform: uppercase;
-  font-style: italic;
-  color: transparent;
-  -webkit-text-stroke: 1.5px var(--pink-600);
-  animation: slide 30s linear infinite;
-}
-@keyframes slide {
-  to {
-    transform: translateX(-50%);
-  }
 }
 
 .head {

@@ -96,8 +96,9 @@ function ItemsPage({ page }) {
 function BlankPage() {
   return (
     <div className={styles.blank}>
-      <span aria-hidden="true">茶</span>
-      <p>Tea is always on the table.</p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/brand/symbol.svg" alt="" aria-hidden="true" />
+      <p>Made for sharing.</p>
       <small>All prices in BDT, inclusive of 5% VAT.</small>
     </div>
   );

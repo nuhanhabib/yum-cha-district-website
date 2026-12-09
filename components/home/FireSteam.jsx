@@ -37,10 +37,6 @@ export default function FireSteam() {
 
   return (
     <section className={styles.section}>
-      <div className={styles.marquee} aria-hidden="true">
-        <span>Wok hei · Dim sum · Since the first flame · Wok hei · Dim sum · Since the first flame ·</span>
-      </div>
-
       <div className="container">
         <div className={styles.head}>
           <span className="eyebrow">Our kitchen</span>

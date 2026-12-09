@@ -5,9 +5,6 @@
   background: var(--pink-900);
   color: var(--paper);
 }
-.eyebrow {
-  color: var(--hi);
-}
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-hero);

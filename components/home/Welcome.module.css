@@ -135,40 +135,6 @@
   margin-top: var(--space-6);
 }
 
-/* scroll cue */
-.scroll {
-  position: absolute;
-  z-index: 2;
-  left: 50%;
-  bottom: var(--space-6);
-  width: 26px;
-  height: 42px;
-  margin-left: -13px;
-  border: 2px solid rgb(255 255 255 / 0.7);
-  border-radius: 14px;
-}
-.scroll span {
-  position: absolute;
-  top: 8px;
-  left: 50%;
-  width: 4px;
-  height: 8px;
-  margin-left: -2px;
-  border-radius: 2px;
-  background: var(--white);
-  animation: wheel 1.6s ease-in-out infinite;
-}
-@keyframes wheel {
-  0% {
-    transform: translateY(0);
-    opacity: 1;
-  }
-  100% {
-    transform: translateY(14px);
-    opacity: 0;
-  }
-}
-
 @media (max-width: 700px) {
   .wall {
     grid-template-columns: repeat(3, 1fr);

@@ -66,7 +66,7 @@
 
   --container: 1240px;
   --nav-h: 72px;
-  --ticker-h: 34px;
+  --ticker-h: 0px; /* no ticker strip */
 
   /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -186,6 +186,10 @@ p {
   border-radius: 50%;
   background: currentColor;
 }
+/* label on pink / dark backgrounds */
+.eyebrow-light {
+  color: var(--white);
+}
 .display {
   font-family: var(--font-display);
   text-transform: uppercase;
@@ -296,60 +300,6 @@ p {
 .chip-star {
   background: var(--pink-600);
   color: var(--white);
-}
-
-/* ---------- Ticker / marquee ---------- */
-.ticker {
-  position: relative;
-  z-index: 1;
-  overflow: hidden;
-  height: var(--ticker-h);
-  display: flex;
-  align-items: center;
-  background: var(--pink-700);
-  color: var(--paper);
-  border-block: 1px solid rgb(255 255 255 / 0.08);
-}
-.ticker--light {
-  background: var(--white);
-  color: var(--pink-600);
-  border-color: var(--line);
-}
-.ticker__track {
-  display: flex;
-  flex-shrink: 0;
-  gap: var(--space-8);
-  padding-right: var(--space-8);
-  animation: ticker var(--ticker-speed, 32s) linear infinite;
-  white-space: nowrap;
-}
-.ticker:hover .ticker__track {
-  animation-play-state: paused;
-}
-.ticker__item {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-8);
-  font-family: var(--font-display);
-  font-size: 13px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-.ticker__item::after {
-  content: "✦";
-  font-size: 10px;
-  color: var(--hi);
-}
-.ticker--light .ticker__item::after {
-  color: var(--pink-600);
-}
-.ticker--reverse .ticker__track {
-  animation-direction: reverse;
-}
-@keyframes ticker {
-  to {
-    transform: translateX(-100%);
-  }
 }
 
 /* ---------- Reduced motion ---------- */

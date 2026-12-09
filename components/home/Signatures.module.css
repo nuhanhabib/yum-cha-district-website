@@ -13,19 +13,6 @@
   overflow: hidden;
   padding-top: calc(var(--nav-h) + var(--ticker-h));
 }
-.bigText {
-  position: absolute;
-  bottom: 2vh;
-  left: 0;
-  white-space: nowrap;
-  font-family: var(--font-display);
-  font-size: clamp(5rem, 16vw, 15rem);
-  line-height: 1;
-  text-transform: uppercase;
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgb(212 42 102 / 0.18);
-  pointer-events: none;
-}
 .head {
   display: flex;
   align-items: flex-end;
@@ -148,7 +135,4 @@
     flex-basis: 78vw;
     scroll-snap-align: center;
   }
-  .bigText {
-    transform: none !important;
   }
-}

@@ -12,7 +12,7 @@ export default function Press({ items = news, title = "In the press", dark = fal
       <BrandPattern tone={dark ? "pink" : "light"} position="left" />
       <div className="container">
         <div className={styles.head}>
-          <span className="eyebrow">News</span>
+          <span className={`eyebrow ${dark ? "eyebrow-light" : ""}`}>News</span>
           <h2 className={styles.title}>{title}</h2>
         </div>
 

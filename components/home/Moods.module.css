@@ -5,9 +5,6 @@
 .head {
   margin-bottom: var(--space-12);
 }
-.eyebrow {
-  color: var(--hi);
-}
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-2xl);

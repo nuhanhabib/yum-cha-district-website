@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import site from "@/lib/site";
-import Ticker from "./Ticker";
 import Logo from "./Logo";
 import styles from "./Navbar.module.css";
 
@@ -37,7 +36,6 @@ export default function Navbar() {
 
   return (
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
-      <Ticker />
       <nav className={styles.bar} aria-label="Main">
         <div className={`container ${styles.inner}`}>
           <Link href="/" className={styles.brand} aria-label={`${site.name} home`}>

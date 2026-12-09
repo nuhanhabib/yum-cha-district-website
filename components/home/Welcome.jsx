@@ -60,7 +60,7 @@ export default function Welcome() {
         </motion.div>
 
         <motion.p className={styles.tagline} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 0.7 }}>
-          {site.intro} · {site.tagline}
+          {site.tagline} · {site.branches.map((b) => b.name).join(" · ")}
         </motion.p>
 
         <motion.div className={styles.actions} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.3, duration: 0.7 }}>
@@ -73,9 +73,6 @@ export default function Welcome() {
         </motion.div>
       </div>
 
-      <a href="#signatures" className={styles.scroll} aria-label="Scroll down">
-        <span />
-      </a>
     </section>
   );
 }
