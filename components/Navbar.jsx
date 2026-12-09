@@ -55,8 +55,8 @@ export default function Navbar() {
           </ul>
 
           <div className={styles.actions}>
-            <Link href="/#locations" className={`btn btn-primary ${styles.cta}`}>
-              Find a table
+            <Link href="/book" className={`btn btn-primary ${styles.cta}`}>
+              Book a table
             </Link>
             <button
               className={`${styles.burger} ${open ? styles.burgerOpen : ""}`}
@@ -104,6 +104,9 @@ export default function Navbar() {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.55 }}
             >
+              <Link href="/book" className={styles.drawerBook} onClick={() => setOpen(false)}>
+                Book a table →
+              </Link>
               {site.branches.map((b) => (
                 <a key={b.id} href={`tel:${b.phone}`} className={styles.drawerCall}>
                   <small>Call {b.name}</small>
