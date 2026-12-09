@@ -4,7 +4,7 @@
   z-index: 100;
   display: grid;
   place-items: center;
-  color: var(--cream-100);
+  color: var(--white);
 }
 /* Hidden instantly for returning visitors (flag set by inline script in layout) */
 :global(html[data-intro="seen"]) .splash {
@@ -16,14 +16,21 @@
   left: 0;
   right: 0;
   height: 50.5%;
-  background: var(--maroon-900);
+  overflow: hidden;
+  background: var(--pink-700);
 }
 .top {
   top: 0;
-  border-bottom: 1px solid rgb(255 199 44 / 0.15);
 }
 .bottom {
   bottom: 0;
+}
+/* keep the pattern continuous across both halves */
+.top > div {
+  inset: 0 0 -100% 0;
+}
+.bottom > div {
+  inset: -100% 0 0 0;
 }
 
 .content {
@@ -33,129 +40,51 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: var(--space-6);
 }
-
-.glow {
+.ring {
   position: absolute;
-  top: 50%;
+  top: 0;
   left: 50%;
-  width: 520px;
-  height: 520px;
-  transform: translate(-50%, -55%);
-  background: radial-gradient(circle, rgb(255 120 30 / 0.28), rgb(155 27 48 / 0.15) 40%, transparent 70%);
-  filter: blur(10px);
-  animation: pulse 2.4s ease-in-out infinite;
-  pointer-events: none;
-}
-@keyframes pulse {
-  50% {
-    transform: translate(-50%, -55%) scale(1.08);
-    opacity: 0.85;
-  }
-}
-
-.flame {
-  width: 64px;
-  height: 80px;
-  margin-bottom: var(--space-3);
-  filter: drop-shadow(0 0 18px rgb(255 140 30 / 0.7));
-  transform-origin: 50% 100%;
-}
-.flameOuter {
-  transform-origin: 50% 100%;
-  animation: flicker 0.9s ease-in-out infinite alternate;
-}
-.flameInner {
-  transform-origin: 50% 100%;
-  animation: flicker 0.6s ease-in-out infinite alternate-reverse;
-}
-@keyframes flicker {
-  0% {
-    transform: scale(1, 1) skewX(0deg);
-  }
-  50% {
-    transform: scale(0.96, 1.06) skewX(2deg);
-  }
-  100% {
-    transform: scale(1.03, 0.97) skewX(-2deg);
-  }
-}
-
-.embers {
-  position: absolute;
-  inset: -40% -30% 0;
-  pointer-events: none;
-}
-.embers span {
-  position: absolute;
-  bottom: 30%;
+  width: 220px;
+  height: 220px;
+  margin-left: -110px;
   border-radius: 50%;
-  background: var(--yellow-500);
-  box-shadow: 0 0 8px 2px rgb(255 140 30 / 0.8);
-  opacity: 0;
-  animation-name: rise;
-  animation-iteration-count: infinite;
-  animation-timing-function: ease-out;
+  border: 2px solid var(--white);
 }
-@keyframes rise {
-  0% {
-    transform: translate(0, 0) scale(1);
-    opacity: 0;
-  }
-  15% {
-    opacity: 1;
-  }
-  100% {
-    transform: translate(var(--drift), -260px) scale(0.2);
-    opacity: 0;
-  }
+.symbol {
+  width: clamp(150px, 30vw, 220px);
+  height: auto;
+  filter: drop-shadow(0 18px 30px rgb(59 13 34 / 0.35));
 }
-
-.word {
-  display: flex;
+.textMask {
   overflow: hidden;
-  font-size: clamp(4rem, 16vw, 9rem);
-  line-height: 1;
-  color: var(--cream-100);
-  text-shadow: 0 6px 0 var(--maroon-950);
+  margin-top: var(--space-4);
+  padding-bottom: 4px;
 }
-.word span {
-  display: inline-block;
+.text {
+  display: block;
+  width: clamp(170px, 34vw, 250px);
+  height: auto;
 }
-.word span:nth-child(n + 5) {
-  color: var(--yellow-500);
-}
-
-.sub {
-  margin-top: var(--space-3);
+.est {
+  margin-top: var(--space-4);
   font-size: var(--fs-xs);
-  font-weight: 700;
+  font-weight: 800;
   text-transform: uppercase;
-  color: var(--yellow-200);
 }
-
 .loader {
-  width: 180px;
+  width: 160px;
   height: 2px;
-  margin-top: var(--space-8);
-  background: rgb(255 255 255 / 0.12);
+  margin-top: var(--space-6);
   border-radius: 2px;
+  background: rgb(255 255 255 / 0.25);
   overflow: hidden;
 }
 .loader span {
   display: block;
   height: 100%;
-  background: var(--yellow-500);
+  background: var(--white);
   transform-origin: left;
-}
-
-.footnote {
-  margin-top: var(--space-3);
-  font-size: 11px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  opacity: 0.45;
 }
 
 .skip {
@@ -164,16 +93,14 @@
   right: var(--space-6);
   bottom: var(--space-6);
   padding: 8px 16px;
-  border: 1px solid rgb(255 255 255 / 0.25);
+  border: 1px solid rgb(255 255 255 / 0.5);
   border-radius: var(--radius-pill);
   font-size: var(--fs-xs);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--cream-100);
-  opacity: 0.7;
-  transition: opacity var(--dur-fast), background var(--dur-fast);
+  color: var(--white);
+  transition: background var(--dur-fast);
 }
 .skip:hover {
-  opacity: 1;
-  background: rgb(255 255 255 / 0.08);
+  background: rgb(255 255 255 / 0.15);
 }
