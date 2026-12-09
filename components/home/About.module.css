@@ -1,0 +1,114 @@
+.about {
+  position: relative;
+  background: var(--cream-100);
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: var(--space-16);
+  align-items: start;
+}
+.statement {
+  margin-top: var(--space-4);
+  font-size: clamp(2.6rem, 1.4rem + 4.5vw, 5.6rem);
+  color: var(--maroon-800);
+}
+.hl {
+  color: var(--maroon-500);
+  position: relative;
+}
+
+.badge {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin-top: var(--space-12);
+  display: grid;
+  place-items: center;
+}
+.badge svg {
+  position: absolute;
+  inset: 0;
+  animation: spin 18s linear infinite;
+}
+.badge text {
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  fill: var(--maroon-700);
+}
+.badge span {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--maroon-800);
+  color: var(--yellow-500);
+  font-family: serif;
+  font-size: 30px;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.story {
+  display: grid;
+  gap: var(--space-6);
+  padding-top: var(--space-12);
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+}
+.lead {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  margin: var(--space-6) 0 0;
+  border-top: 2px solid var(--maroon-800);
+}
+.stat {
+  padding: var(--space-6) var(--space-4) var(--space-6) 0;
+  border-bottom: 1px solid var(--cream-300);
+}
+.stat:nth-child(odd) {
+  border-right: 1px solid var(--cream-300);
+}
+.stat:nth-child(even) {
+  padding-left: var(--space-6);
+}
+.stat dt {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.stat dd {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 2rem + 2vw, 3.8rem);
+  line-height: 1;
+  color: var(--maroon-700);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+  .story {
+    padding-top: 0;
+  }
+  .badge {
+    margin-top: var(--space-6);
+  }
+}
