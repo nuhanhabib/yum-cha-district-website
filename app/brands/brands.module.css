@@ -1,0 +1,227 @@
+.hero {
+  padding: calc(var(--nav-h) + var(--ticker-h) + var(--space-12)) 0 var(--space-12);
+  background: var(--maroon-900);
+  color: var(--cream-100);
+}
+.eyebrow {
+  color: var(--yellow-500);
+}
+.title {
+  margin-top: var(--space-3);
+  font-size: var(--fs-hero);
+  color: var(--cream-100);
+  text-shadow: 0 6px 0 var(--maroon-950);
+}
+
+/* ---------- Split brands ---------- */
+.split {
+  display: flex;
+  min-height: 86svh;
+}
+.brand {
+  position: relative;
+  flex: 1 1 0;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding: var(--space-12) var(--space-8);
+  transition: flex-grow 0.7s var(--ease-out);
+}
+.brand:hover {
+  flex-grow: 1.5;
+}
+.ycd {
+  background:
+    radial-gradient(circle at 70% 25%, rgb(255 199 44 / 0.16), transparent 50%),
+    linear-gradient(160deg, var(--maroon-700), var(--maroon-900));
+  color: var(--cream-100);
+}
+.mama {
+  --mama: #1f4d3f;
+  --mama-dark: #0f2a22;
+  --mama-gold: #e9c46a;
+  background:
+    radial-gradient(circle at 30% 25%, rgb(233 196 106 / 0.18), transparent 50%),
+    linear-gradient(200deg, var(--mama), var(--mama-dark));
+  color: #f4efe2;
+}
+
+.since {
+  position: absolute;
+  top: var(--space-8);
+  left: var(--space-8);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid currentColor;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.body {
+  position: relative;
+  z-index: 2;
+  max-width: 460px;
+}
+.zh {
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+.body h2 {
+  margin-top: var(--space-2);
+  font-size: clamp(2.8rem, 1.6rem + 4vw, 5.5rem);
+}
+.ycd h2 {
+  color: var(--yellow-500);
+}
+.mama h2 {
+  color: var(--mama-gold);
+}
+.line {
+  margin-top: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.text {
+  margin-top: var(--space-4);
+  opacity: 0.85;
+}
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+.ghost {
+  color: var(--cream-100);
+}
+.mamaBtn {
+  background: var(--mama-gold);
+  color: var(--mama-dark);
+  box-shadow: 0 6px 0 var(--mama-dark);
+}
+
+/* floating dishes on the YCD side */
+.art {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.art > span {
+  position: absolute;
+  filter: drop-shadow(0 24px 24px rgb(0 0 0 / 0.4));
+  transition: transform 0.9s var(--ease-out);
+}
+.art svg,
+.art img {
+  width: 100%;
+  height: auto;
+}
+.float0 {
+  top: 12%;
+  right: 8%;
+  width: 34%;
+  animation: float 6s ease-in-out infinite;
+}
+.float1 {
+  top: 40%;
+  right: 34%;
+  width: 22%;
+  animation: float 7s ease-in-out infinite reverse;
+}
+.float2 {
+  top: 6%;
+  right: 46%;
+  width: 18%;
+  animation: float 5s ease-in-out infinite;
+}
+.ycd:hover .float0 {
+  transform: translate(-10px, 10px) rotate(-6deg) scale(1.05);
+}
+.ycd:hover .float1 {
+  transform: translate(10px, -10px) rotate(8deg);
+}
+@keyframes float {
+  50% {
+    translate: 0 -14px;
+  }
+}
+
+/* Mamagocho side: sun + script */
+.mamaArt {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.sun {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  width: 40%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--mama-gold) 0 40%, transparent 41%),
+    repeating-conic-gradient(from 0deg, rgb(233 196 106 / 0.35) 0 6deg, transparent 6deg 18deg);
+  animation: spin 40s linear infinite;
+  opacity: 0.9;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.thai {
+  position: absolute;
+  top: 46%;
+  right: 6%;
+  font-size: clamp(5rem, 12vw, 11rem);
+  font-weight: 700;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgb(233 196 106 / 0.4);
+  transition: transform 0.9s var(--ease-out);
+}
+.mama:hover .thai {
+  transform: translateX(-20px) rotate(-4deg);
+}
+
+@media (max-width: 900px) {
+  .split {
+    flex-direction: column;
+  }
+  .brand {
+    min-height: 80svh;
+    padding: var(--space-8) var(--space-6);
+  }
+  .brand:hover {
+    flex-grow: 1;
+  }
+  .since {
+    top: var(--space-6);
+    left: var(--space-6);
+  }
+  .float0 {
+    width: 46%;
+  }
+  .float1 {
+    width: 30%;
+    right: 46%;
+    top: 30%;
+  }
+  .float2 {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand {
+    transition: none;
+  }
+}
