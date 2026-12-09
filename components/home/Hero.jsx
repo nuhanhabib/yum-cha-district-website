@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import DishArt from "@/components/DishArt";
 import { menu, formatPrice } from "@/data/menu";
 import site from "@/lib/site";
+import BrandPattern from "@/components/BrandPattern";
 import styles from "./Hero.module.css";
 
 const HERO_SLUGS = [
@@ -49,12 +50,14 @@ export default function Hero() {
 
   return (
     <section
+      id="signatures"
       className={styles.hero}
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
       aria-label="Signature dishes"
     >
+      <BrandPattern tone="pink" position="left" />
       <div className={styles.glow} />
       <span className={styles.vertical} aria-hidden="true">
         {site.localNames.zh} · Since {site.since}
@@ -70,7 +73,7 @@ export default function Hero() {
 
           <AnimatePresence mode="wait" initial={false}>
             <motion.div key={dish.slug} className={styles.dishText}>
-              <h1 className={styles.title} aria-live="polite">
+              <h2 className={styles.title} aria-live="polite">
                 {splitName(dish.name).map((line, li) => (
                   <span className={styles.line} key={line}>
                     <motion.span
@@ -83,7 +86,7 @@ export default function Hero() {
                     </motion.span>
                   </span>
                 ))}
-              </h1>
+              </h2>
 
               <motion.p
                 className={styles.desc}
