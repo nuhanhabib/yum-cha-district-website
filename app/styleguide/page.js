@@ -1,4 +1,3 @@
-import Ticker from "@/components/Ticker";
 import Logo from "@/components/Logo";
 import { menu, formatPrice } from "@/data/menu";
 import styles from "./styleguide.module.css";
@@ -97,10 +96,6 @@ export default function StyleGuide() {
         </ul>
       </div>
 
-      <div style={{ marginTop: "var(--space-12)" }}>
-        <Ticker />
-        <Ticker variant="light" reverse />
-      </div>
     </div>
   );
 }

@@ -6,7 +6,6 @@ import Moods from "@/components/home/Moods";
 import FireSteam from "@/components/home/FireSteam";
 import Locations from "@/components/home/Locations";
 import BookSection from "@/components/home/BookSection";
-import Ticker from "@/components/Ticker";
 import Press from "@/components/press/Press";
 import { news } from "@/data/news";
 
@@ -15,7 +14,6 @@ export default function Home() {
     <>
       <Welcome />
       <Hero />
-      <Ticker variant="light" speed={36} />
       <About />
       <Signatures />
       <Moods />

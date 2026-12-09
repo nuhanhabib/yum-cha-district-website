@@ -1,6 +1,5 @@
 import FlipBook from "@/components/menu/FlipBook";
 import FullMenu from "@/components/menu/FullMenu";
-import Ticker from "@/components/Ticker";
 import BrandPattern from "@/components/BrandPattern";
 import { getMenu } from "@/lib/menu";
 import site from "@/lib/site";
@@ -19,7 +18,7 @@ export default async function MenuPage() {
       <section className={styles.hero}>
         <BrandPattern tone="pink" position="top" />
         <div className={`container above-pattern ${styles.head}`}>
-          <span className={`eyebrow ${styles.eyebrow}`}>The menu</span>
+          <span className="eyebrow eyebrow-light">The menu</span>
           <h1 className={styles.title}>
             Open the <span className="text-hi">book.</span>
           </h1>
@@ -35,10 +34,6 @@ export default async function MenuPage() {
         </span>
       </section>
 
-      <Ticker
-        variant="light"
-        items={["Browse everything", "Search by name", "Filter by heat", "Veg options", "Signatures marked ★"]}
-      />
 
       <div className={`container ${styles.browseHead}`}>
         <span className="eyebrow">À la carte</span>

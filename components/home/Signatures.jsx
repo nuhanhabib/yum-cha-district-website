@@ -25,15 +25,10 @@ export default function Signatures() {
   const wrap = useRef(null);
   const { scrollYProgress } = useScroll({ target: wrap, offset: ["start start", "end end"] });
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-62%"]);
-  const big = useTransform(scrollYProgress, [0, 1], ["0%", "-30%"]);
 
   return (
     <section ref={wrap} className={styles.wrap} aria-labelledby="sig-title">
       <div className={styles.sticky}>
-        <motion.div className={styles.bigText} style={{ x: big }} aria-hidden="true">
-          Dangerously delicious · Dangerously delicious ·
-        </motion.div>
-
         <div className={`container ${styles.head}`}>
           <div>
             <span className="eyebrow">Crowd favourites</span>
