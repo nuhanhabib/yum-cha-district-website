@@ -4,7 +4,7 @@
   display: grid;
   place-items: center;
   overflow: hidden;
-  padding: calc(var(--nav-h) + var(--ticker-h) + var(--space-8)) var(--space-4) var(--space-16);
+  padding: calc(var(--nav-h) + var(--ticker-h) + var(--space-6)) var(--space-4) var(--space-8);
   background: #0b0f17;
   color: var(--white);
 }
@@ -83,7 +83,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 44px 56px 46px;
+  padding: clamp(30px, 4.5vh, 44px) clamp(36px, 5vh, 56px) clamp(32px, 4.5vh, 46px);
   background: rgb(5 9 16 / 0.92);
   box-shadow: 0 40px 80px rgb(0 0 0 / 0.55);
   backdrop-filter: blur(6px);
@@ -116,11 +116,14 @@
 }
 .logo {
   display: block;
+  /* shrink on short screens so the sign, tagline and buttons all fit */
+  height: clamp(150px, 30vh, 250px) !important;
+  width: auto !important;
   filter: drop-shadow(0 0 30px rgb(235 62 116 / 0.35));
 }
 
 .tagline {
-  margin-top: var(--space-8);
+  margin-top: clamp(var(--space-4), 3.5vh, var(--space-8));
   font-size: var(--fs-sm);
   font-weight: 700;
   letter-spacing: 0.24em;
@@ -146,7 +149,8 @@
   .card {
     padding: 34px 34px 36px;
   }
-  .card img {
-    height: 190px !important;
+  .tagline {
+    font-size: var(--fs-xs);
+    letter-spacing: 0.16em;
   }
 }
