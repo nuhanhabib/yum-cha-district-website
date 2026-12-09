@@ -2,6 +2,7 @@ import FlipBook from "@/components/menu/FlipBook";
 import FullMenu from "@/components/menu/FullMenu";
 import Ticker from "@/components/Ticker";
 import { getMenu } from "@/lib/menu";
+import { getCurrentUser } from "@/lib/auth";
 import site from "@/lib/site";
 import styles from "./menu.module.css";
 
@@ -12,6 +13,7 @@ export const metadata = {
 
 export default async function MenuPage() {
   const { categories, items } = await getMenu();
+  const user = await getCurrentUser();
 
   return (
     <>
@@ -42,7 +44,7 @@ export default async function MenuPage() {
         <span className="eyebrow">À la carte</span>
         <h2>Browse everything</h2>
       </div>
-      <FullMenu categories={categories} items={items} vatNote={site.vatNote} />
+      <FullMenu categories={categories} items={items} vatNote={site.vatNote} favorites={user?.favorites || []} loggedIn={!!user} />
     </>
   );
 }
