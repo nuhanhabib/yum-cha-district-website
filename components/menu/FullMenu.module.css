@@ -195,9 +195,11 @@
   height: 100%;
   transition: transform var(--dur-slow) var(--ease-out);
 }
-.item:hover .thumb svg,
-.item:hover .thumb img {
+.item:hover .thumb svg {
   transform: rotate(60deg);
+}
+.item:hover .thumb img {
+  transform: scale(1.08);
 }
 .body {
   flex: 1;

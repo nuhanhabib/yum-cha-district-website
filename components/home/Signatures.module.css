@@ -94,9 +94,11 @@
   filter: drop-shadow(0 16px 20px rgb(0 0 0 / 0.35));
   transition: transform var(--dur-slow) var(--ease-out);
 }
-.card:hover .art svg,
-.card:hover .art img {
+.card:hover .art svg {
   transform: rotate(40deg) scale(1.05);
+}
+.card:hover .art img {
+  transform: scale(1.06);
 }
 .info h3 {
   font-size: 1.7rem;

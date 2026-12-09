@@ -168,14 +168,23 @@ function Cup({ p, shine }) {
 
 export default function DishArt({ dish, size = 320, className, priority = false }) {
   if (dish.image) {
+    const ring = Math.max(3, Math.round(size * 0.035));
     return (
       <Image
         src={dish.image}
         alt={dish.name}
         width={size}
         height={size}
+        sizes={`${size}px`}
         className={className}
-        style={{ borderRadius: "50%", objectFit: "cover" }}
+        data-photo=""
+        style={{
+          borderRadius: "50%",
+          objectFit: "cover",
+          aspectRatio: "1",
+          border: `${ring}px solid #fbf7f0`,
+          boxSizing: "border-box",
+        }}
         priority={priority}
       />
     );
