@@ -1,6 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useTransition } from "react";
+import Link from "next/link";
+import { saveTable } from "@/lib/actions/account";
 import { AnimatePresence, motion } from "framer-motion";
 import { formatPrice } from "@/data/menu";
 import site from "@/lib/site";
@@ -27,9 +29,11 @@ function buildMessage({ rows, total, guests, branch }) {
   ].join("\n");
 }
 
-export default function TableSummary({ table }) {
+export default function TableSummary({ table, loggedIn }) {
   const { rows, total, count, food, perHead, guests, setGuests, branch, setBranch, add, remove, clearLine, clear } = table;
   const [copied, setCopied] = useState(false);
+  const [saved, setSaved] = useState(null); // null | "ok" | error message
+  const [saving, startSave] = useTransition();
   const b = site.branches.find((x) => x.id === branch) || site.branches[0];
   const meter = fullness(food, guests);
   const message = buildMessage({ rows, total, guests, branch: b });
@@ -42,6 +46,17 @@ export default function TableSummary({ table }) {
       setTimeout(() => setCopied(false), 2000);
     } catch {}
   };
+
+  const save = () =>
+    startSave(async () => {
+      const res = await saveTable({
+        guests,
+        branch,
+        lines: rows.map((r) => ({ slug: r.dish.slug, qty: r.qty })),
+      });
+      setSaved(res?.ok ? "ok" : res?.error === "signin" ? "Please sign in again." : res?.error || "Couldn't save.");
+      setTimeout(() => setSaved(null), 3000);
+    });
 
   return (
     <aside className={styles.panel} id="your-table" aria-label="Your table">
@@ -156,6 +171,16 @@ export default function TableSummary({ table }) {
         <a href={b.facebook} target="_blank" rel="noopener noreferrer" className={styles.fb}>
           Or message {b.name} on Facebook →
         </a>
+        <div className={styles.save}>
+          {loggedIn ? (
+            <button onClick={save} disabled={!count || saving}>
+              {saving ? "Saving…" : saved === "ok" ? "Saved to your profile ✓" : "♥ Save this table"}
+            </button>
+          ) : (
+            <Link href="/login?next=/table">Sign in to save this table</Link>
+          )}
+          {saved && saved !== "ok" && <small role="alert">{saved}</small>}
+        </div>
       </div>
     </aside>
   );
