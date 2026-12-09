@@ -38,7 +38,7 @@ public/images/       Dish + interior photography
 ## Roadmap
 
 - [x] Part 1 — Setup, design system, intro splash, navbar, footer
-- [ ] Part 2 — Home page sections (hero, signatures, about, locations)
+- [x] Part 2 — Home page sections (hero, signatures, about, locations)
 - [ ] Part 3 — Menu (flip-book menu + full filterable menu)
 - [ ] Part 4 — "Set your table" plate builder
 - [ ] Part 5 — Brands & news
