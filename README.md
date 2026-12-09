@@ -29,6 +29,16 @@ public/brand/        Logo files
 public/images/       Dish + interior photography
 ```
 
+## Table bookings
+
+Guests request a table at `/book` (also on the home page): branch, date, time, number of guests,
+name and phone or email. Each request is emailed to the restaurant (`BOOKING_EMAIL_TO`), and the guest
+gets a copy if they gave an email. Set the `SMTP_*` values in `.env.local` — with Gmail, use an
+[App password](https://myaccount.google.com/apppasswords). Without SMTP set up, requests are printed
+to the terminal in development.
+
+Opening hours and the last seating time are in `lib/site.js` and `lib/booking.js`.
+
 ## Brand assets
 
 - Put the official logo at `public/brand/logo.svg` (or `.png`).
