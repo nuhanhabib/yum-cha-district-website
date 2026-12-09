@@ -35,7 +35,11 @@ export const viewport = {
 };
 
 // Runs before paint: hides the intro instantly if it was already shown this session
-const introFlag = `try{if(sessionStorage.getItem("yc-intro-seen")==="1")document.documentElement.dataset.intro="seen"}catch(e){}`;
+// Runs before paint:
+//  - hides the intro instantly if it was already shown this session
+//  - opens the page at the top instead of where the browser last left it
+const introFlag = `try{if(sessionStorage.getItem("yc-intro-seen")==="1")document.documentElement.dataset.intro="seen"}catch(e){}
+try{if(!location.hash){history.scrollRestoration="manual";window.scrollTo(0,0)}}catch(e){}`;
 
 export default function RootLayout({ children }) {
   return (
