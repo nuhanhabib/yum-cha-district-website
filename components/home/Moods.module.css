@@ -1,12 +1,12 @@
 .moods {
-  background: var(--maroon-900);
-  color: var(--cream-100);
+  background: var(--pink-900);
+  color: var(--paper);
 }
 .head {
   margin-bottom: var(--space-12);
 }
 .eyebrow {
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .title {
   margin-top: var(--space-3);
@@ -29,8 +29,8 @@
   border-radius: var(--radius-lg);
   cursor: pointer;
   background:
-    radial-gradient(circle at 70% 20%, rgb(255 199 44 / 0.18), transparent 50%),
-    linear-gradient(170deg, var(--tone), var(--maroon-950));
+    radial-gradient(circle at 70% 20%, rgb(255 255 255 / 0.18), transparent 50%),
+    linear-gradient(170deg, var(--tone), var(--pink-900));
   border: 1px solid rgb(255 255 255 / 0.08);
 }
 .open {
@@ -43,13 +43,13 @@
   font-family: serif;
   font-size: 260px;
   line-height: 1;
-  color: rgb(255 199 44 / 0.12);
+  color: rgb(255 255 255 / 0.12);
   transition:
     color var(--dur-med),
     transform var(--dur-slow) var(--ease-out);
 }
 .open .glyph {
-  color: rgb(255 199 44 / 0.3);
+  color: rgb(255 255 255 / 0.3);
   transform: rotate(-6deg) scale(1.05);
 }
 .index {
@@ -58,7 +58,7 @@
   left: var(--space-6);
   font-family: var(--font-display);
   font-size: var(--fs-lg);
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .body {
   position: absolute;
@@ -71,8 +71,8 @@
   margin-bottom: var(--space-2);
   padding: 3px 10px;
   border-radius: var(--radius-pill);
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--hi);
+  color: var(--pink-900);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.1em;

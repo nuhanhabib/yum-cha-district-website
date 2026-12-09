@@ -2,11 +2,21 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 10% 0%, rgb(255 199 44 / 0.08), transparent 45%),
-    var(--maroon-900);
-  color: var(--cream-100);
+    radial-gradient(ellipse at 10% 0%, rgb(255 255 255 / 0.08), transparent 45%),
+    var(--pink-900);
+  color: var(--paper);
 }
 
+.top,
+.grid,
+.bottom {
+  position: relative;
+  z-index: 1;
+}
+.logo {
+  display: block;
+  margin-bottom: var(--space-6);
+}
 .top {
   display: flex;
   align-items: flex-end;
@@ -29,7 +39,7 @@
 .colTitle {
   margin-bottom: var(--space-4);
   font-size: var(--fs-lg);
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .list {
   list-style: none;
@@ -45,7 +55,7 @@
 }
 .list a:hover {
   opacity: 1;
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .address {
   font-style: normal;
@@ -72,35 +82,15 @@
 }
 .note {
   font-size: var(--fs-xs);
-  color: var(--yellow-200);
+  color: var(--hi-tint);
   opacity: 0.8;
 }
 .email {
   font-size: var(--fs-sm);
   font-weight: 700;
-  border-bottom: 1px solid var(--yellow-500);
+  border-bottom: 1px solid var(--hi);
 }
 
-.giant {
-  display: flex;
-  align-items: baseline;
-  justify-content: center;
-  gap: 0.15em;
-  font-family: var(--font-display);
-  font-size: clamp(5rem, 22vw, 20rem);
-  line-height: 0.8;
-  text-transform: uppercase;
-  color: transparent;
-  -webkit-text-stroke: 1px rgb(255 199 44 / 0.28);
-  user-select: none;
-  white-space: nowrap;
-  margin-bottom: -0.08em;
-}
-.giantZh {
-  font-family: serif;
-  font-size: 0.45em;
-  -webkit-text-stroke: 1px rgb(255 199 44 / 0.2);
-}
 
 .bottom {
   display: flex;

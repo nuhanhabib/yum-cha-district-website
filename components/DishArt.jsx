@@ -72,7 +72,7 @@ function Bowl({ r, p, dish, shine }) {
   return (
     <>
       <circle cx="100" cy="100" r="96" fill="#f8f3ea" />
-      <circle cx="100" cy="100" r="96" fill="none" stroke="#7a1426" strokeWidth="5" strokeDasharray="10 6" />
+      <circle cx="100" cy="100" r="96" fill="none" stroke="#eb3e74" strokeWidth="5" strokeDasharray="10 6" />
       <circle cx="100" cy="100" r="80" fill={base} />
       <circle cx="100" cy="100" r="80" fill={`url(#${shine})`} />
       {noodles &&
@@ -161,7 +161,7 @@ function Cup({ p, shine }) {
         <rect key={i} x={78 + i * 11} y={82 + (i % 2) * 14} width="16" height="16" rx="3" fill="#fff" opacity="0.55" />
       ))}
       <circle cx="128" cy="78" r="8" fill={p.accent} />
-      <rect x="140" y="40" width="6" height="70" rx="3" fill="#7a1426" transform="rotate(30 143 75)" />
+      <rect x="140" y="40" width="6" height="70" rx="3" fill="#eb3e74" transform="rotate(30 143 75)" />
     </>
   );
 }
@@ -182,7 +182,7 @@ export default function DishArt({ dish, size = 320, className, priority = false 
           borderRadius: "50%",
           objectFit: "cover",
           aspectRatio: "1",
-          border: `${ring}px solid #fbf7f0`,
+          border: `${ring}px solid #ffffff`,
           boxSizing: "border-box",
         }}
         priority={priority}

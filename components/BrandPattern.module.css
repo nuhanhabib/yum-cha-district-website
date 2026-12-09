@@ -1,0 +1,61 @@
+.wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+.wrap img {
+  position: absolute;
+  width: max(140vw, 1400px);
+  max-width: none;
+  height: auto;
+}
+.pink img {
+  opacity: 0.22;
+}
+.light img {
+  opacity: 0.045;
+  filter: grayscale(1);
+}
+
+.center img {
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+}
+.left img {
+  left: -45%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.right img {
+  right: -45%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.top img {
+  left: 50%;
+  top: -60%;
+  translate: -50% 0;
+}
+
+.drift {
+  animation: drift 40s ease-in-out infinite alternate;
+}
+.spin {
+  animation: spin 180s linear infinite;
+}
+@keyframes drift {
+  from {
+    transform: scale(1) rotate(0deg);
+  }
+  to {
+    transform: scale(1.06) rotate(4deg);
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

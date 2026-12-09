@@ -1,7 +1,7 @@
 .section {
   position: relative;
   padding-bottom: var(--space-24);
-  background: var(--cream-100);
+  background: var(--paper);
   overflow: hidden;
 }
 .marquee {
@@ -17,7 +17,7 @@
   text-transform: uppercase;
   font-style: italic;
   color: transparent;
-  -webkit-text-stroke: 1.5px var(--maroon-600);
+  -webkit-text-stroke: 1.5px var(--pink-600);
   animation: slide 30s linear infinite;
 }
 @keyframes slide {
@@ -32,7 +32,7 @@
 .title {
   margin: var(--space-3) 0 var(--space-2);
   font-size: var(--fs-2xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .head p {
   color: var(--ink-soft);
@@ -59,7 +59,7 @@
   background:
     radial-gradient(circle at 30% 80%, rgb(255 110 20 / 0.55), transparent 50%),
     linear-gradient(160deg, #2a0508, #4a0a10 60%, #7a1a10);
-  color: var(--cream-100);
+  color: var(--paper);
 }
 .steam {
   justify-content: flex-end;
@@ -67,7 +67,7 @@
   background:
     radial-gradient(circle at 70% 30%, rgb(255 255 255 / 0.8), transparent 55%),
     linear-gradient(200deg, #f7efe3, #e9dcc8);
-  color: var(--maroon-900);
+  color: var(--pink-900);
 }
 
 .art {
@@ -114,7 +114,7 @@
   font-style: italic;
 }
 .fire .label h3 {
-  color: var(--yellow-500);
+  color: var(--hi);
   text-shadow: 0 0 30px rgb(255 120 20 / 0.7);
 }
 .steam .label {
@@ -141,7 +141,7 @@
   position: absolute;
   inset: auto 0 0 0;
   height: 40%;
-  background: radial-gradient(ellipse at 30% 100%, rgb(255 199 44 / 0.35), transparent 60%);
+  background: radial-gradient(ellipse at 30% 100%, rgb(255 255 255 / 0.35), transparent 60%);
   animation: flick 1.4s ease-in-out infinite alternate;
 }
 @keyframes flick {
@@ -202,7 +202,7 @@
   left: var(--pos);
   width: 3px;
   margin-left: -1.5px;
-  background: var(--yellow-500);
+  background: var(--hi);
   z-index: 3;
 }
 .handle span {
@@ -215,11 +215,11 @@
   place-items: center;
   border-radius: 50%;
   transform: translate(-50%, -50%);
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--hi);
+  color: var(--pink-900);
   font-size: 22px;
   font-weight: 800;
-  box-shadow: 0 0 0 6px rgb(255 199 44 / 0.3), var(--shadow-md);
+  box-shadow: 0 0 0 6px rgb(255 255 255 / 0.3), var(--shadow-md);
 }
 
 @media (max-width: 700px) {

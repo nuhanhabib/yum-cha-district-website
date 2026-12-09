@@ -1,6 +1,6 @@
 .menu {
   padding-bottom: var(--space-24);
-  background: var(--cream-100);
+  background: var(--paper);
 }
 
 /* ---------- Sticky search / filter / tab bar ---------- */
@@ -9,10 +9,10 @@
   top: calc(var(--nav-h) + var(--ticker-h));
   z-index: 20;
   padding-block: var(--space-4) 0;
-  background: rgb(251 246 238 / 0.94);
+  background: rgb(255 255 255 / 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--cream-300);
+  border-bottom: 1px solid var(--line);
 }
 .barInner {
   display: grid;
@@ -33,16 +33,16 @@
   padding: 0 var(--space-4);
   border-radius: var(--radius-pill);
   background: var(--white);
-  border: 2px solid var(--cream-300);
+  border: 2px solid var(--line);
   transition: border-color var(--dur-fast);
 }
 .search:focus-within {
-  border-color: var(--maroon-600);
+  border-color: var(--pink-600);
 }
 .search svg {
   width: 18px;
   height: 18px;
-  color: var(--maroon-600);
+  color: var(--pink-600);
   flex-shrink: 0;
 }
 .search input {
@@ -63,19 +63,19 @@
   height: 38px;
   padding: 0 14px;
   border-radius: var(--radius-pill);
-  border: 2px solid var(--cream-300);
+  border: 2px solid var(--line);
   background: var(--white);
   font-size: var(--fs-sm);
   font-weight: 700;
   transition: all var(--dur-fast);
 }
 .filters button:hover {
-  border-color: var(--maroon-600);
+  border-color: var(--pink-600);
 }
 .filters .on {
-  background: var(--maroon-800);
-  border-color: var(--maroon-800);
-  color: var(--yellow-500);
+  background: var(--pink-800);
+  border-color: var(--pink-800);
+  color: var(--hi);
 }
 
 .tabs {
@@ -103,7 +103,7 @@
   font-size: 10px;
   padding: 1px 6px;
   border-radius: var(--radius-pill);
-  background: var(--cream-200);
+  background: var(--blush);
 }
 .tabs button::after {
   content: "";
@@ -113,19 +113,19 @@
   bottom: 0;
   height: 3px;
   border-radius: 3px 3px 0 0;
-  background: var(--maroon-700);
+  background: var(--pink-700);
   transform: scaleX(0);
   transition: transform var(--dur-med) var(--ease-out);
 }
 .tabs .tabOn {
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .tabs .tabOn::after {
   transform: scaleX(1);
 }
 .tabs .tabOn small {
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--pink-600);
+  color: var(--white);
 }
 
 /* ---------- Groups ---------- */
@@ -145,14 +145,14 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--maroon-800);
-  color: var(--yellow-500);
+  background: var(--pink-800);
+  color: var(--hi);
   font-family: serif;
   font-size: 26px;
 }
 .groupHead h2 {
   font-size: var(--fs-xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .groupHead p {
   color: var(--ink-soft);
@@ -173,14 +173,14 @@
   padding: var(--space-4);
   border-radius: var(--radius-md);
   background: var(--white);
-  border: 1px solid var(--cream-300);
+  border: 1px solid var(--line);
   transition:
     border-color var(--dur-fast),
     box-shadow var(--dur-med),
     transform var(--dur-med) var(--ease-out);
 }
 .item:hover {
-  border-color: var(--maroon-600);
+  border-color: var(--pink-600);
   box-shadow: var(--shadow-md);
   transform: translateY(-2px);
 }
@@ -222,7 +222,7 @@
 .price {
   font-family: var(--font-display);
   font-size: 1.25rem;
-  color: var(--maroon-700);
+  color: var(--pink-700);
   white-space: nowrap;
 }
 .body p {
@@ -249,7 +249,7 @@
 }
 .empty h3 {
   font-size: var(--fs-xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .empty p {
   color: var(--ink-soft);

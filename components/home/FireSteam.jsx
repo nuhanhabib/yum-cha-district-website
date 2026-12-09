@@ -45,7 +45,7 @@ export default function FireSteam() {
         <div className={styles.head}>
           <span className="eyebrow">Our kitchen</span>
           <h2 className={styles.title}>
-            Two stations. <span className="text-maroon">One table.</span>
+            Two stations. <span className="text-pink">One table.</span>
           </h2>
           <p>Drag to see both sides of the kitchen.</p>
         </div>

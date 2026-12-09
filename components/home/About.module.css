@@ -1,6 +1,6 @@
 .about {
   position: relative;
-  background: var(--cream-100);
+  background: var(--paper);
 }
 .grid {
   display: grid;
@@ -11,10 +11,10 @@
 .statement {
   margin-top: var(--space-4);
   font-size: clamp(2.6rem, 1.4rem + 4.5vw, 5.6rem);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .hl {
-  color: var(--maroon-500);
+  color: var(--pink-500);
   position: relative;
 }
 
@@ -36,7 +36,7 @@
   font-size: 10.5px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  fill: var(--maroon-700);
+  fill: var(--pink-700);
 }
 .badge span {
   width: 64px;
@@ -44,8 +44,8 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--maroon-800);
-  color: var(--yellow-500);
+  background: var(--pink-800);
+  color: var(--hi);
   font-family: serif;
   font-size: 30px;
 }
@@ -74,14 +74,14 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 0;
   margin: var(--space-6) 0 0;
-  border-top: 2px solid var(--maroon-800);
+  border-top: 2px solid var(--pink-800);
 }
 .stat {
   padding: var(--space-6) var(--space-4) var(--space-6) 0;
-  border-bottom: 1px solid var(--cream-300);
+  border-bottom: 1px solid var(--line);
 }
 .stat:nth-child(odd) {
-  border-right: 1px solid var(--cream-300);
+  border-right: 1px solid var(--line);
 }
 .stat:nth-child(even) {
   padding-left: var(--space-6);
@@ -97,7 +97,7 @@
   font-family: var(--font-display);
   font-size: clamp(2.6rem, 2rem + 2vw, 3.8rem);
   line-height: 1;
-  color: var(--maroon-700);
+  color: var(--pink-700);
 }
 
 @media (max-width: 900px) {

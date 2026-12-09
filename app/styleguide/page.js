@@ -1,23 +1,23 @@
 import Ticker from "@/components/Ticker";
-import Wordmark from "@/components/Wordmark";
+import Logo from "@/components/Logo";
 import { menu, formatPrice } from "@/data/menu";
 import styles from "./styleguide.module.css";
 
 export const metadata = { title: "Style guide", robots: { index: false } };
 
 const swatches = [
-  ["Maroon 950", "--maroon-950"],
-  ["Maroon 900", "--maroon-900"],
-  ["Maroon 800", "--maroon-800"],
-  ["Maroon 700", "--maroon-700"],
-  ["Maroon 600", "--maroon-600"],
-  ["Yellow 500", "--yellow-500"],
-  ["Yellow 200", "--yellow-200"],
-  ["Cream 100", "--cream-100"],
-  ["Cream 200", "--cream-200"],
-  ["Plate", "--plate"],
-  ["Brand pink", "--pink-500"],
-  ["Shopfront teal", "--teal-300"],
+  ["Pink 950", "--pink-950"],
+  ["Pink 900", "--pink-900"],
+  ["Pink 800 · pattern", "--pink-800"],
+  ["Pink 700 · background", "--pink-700"],
+  ["Pink 600 · text", "--pink-600"],
+  ["Pink 500 · logo", "--pink-500"],
+  ["Pink 200", "--pink-200"],
+  ["Pink 100", "--pink-100"],
+  ["Blush", "--blush"],
+  ["Mist", "--mist"],
+  ["Ink", "--ink"],
+  ["Gold", "--gold"],
 ];
 
 // Internal page for reviewing the design system. Not linked in the navbar.
@@ -43,7 +43,7 @@ export default function StyleGuide() {
 
         <h2 className={styles.h2}>Type</h2>
         <p className="display" style={{ fontSize: "var(--fs-hero)" }}>
-          Truffle <span className="text-maroon">Hargao</span>
+          Truffle <span className="text-pink">Hargao</span>
         </p>
         <p className="display" style={{ fontSize: "var(--fs-2xl)" }}>
           Every night has a mood
@@ -74,11 +74,15 @@ export default function StyleGuide() {
           <span className="chip">5 pcs</span>
         </div>
 
-        <h2 className={styles.h2}>Wordmark</h2>
+        <h2 className={styles.h2}>Logo</h2>
         <div className={styles.row}>
-          <Wordmark />
+          <Logo height={160} />
+          <Logo layout="horizontal" height={56} />
           <div className={styles.darkBox}>
-            <Wordmark size="lg" light />
+            <Logo variant="white" height={160} />
+          </div>
+          <div className={styles.darkBox} style={{ background: "#0b0f17" }}>
+            <Logo variant="pinkwhite" height={160} />
           </div>
         </div>
 
@@ -95,7 +99,7 @@ export default function StyleGuide() {
 
       <div style={{ marginTop: "var(--space-12)" }}>
         <Ticker />
-        <Ticker variant="yellow" reverse />
+        <Ticker variant="light" reverse />
       </div>
     </div>
   );

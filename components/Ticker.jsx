@@ -2,10 +2,10 @@ import site from "@/lib/site";
 
 /**
  * Infinite scrolling strip.
- * variant: "maroon" | "yellow"   reverse: scroll the other way
+ * variant: "pink" | "light"   reverse: scroll the other way
  */
-export default function Ticker({ items = site.ticker, variant = "maroon", reverse = false, speed = 32 }) {
-  const cls = ["ticker", variant === "yellow" && "ticker--yellow", reverse && "ticker--reverse"]
+export default function Ticker({ items = site.ticker, variant = "pink", reverse = false, speed = 32 }) {
+  const cls = ["ticker", variant === "light" && "ticker--light", reverse && "ticker--reverse"]
     .filter(Boolean)
     .join(" ");
 

@@ -1,23 +1,23 @@
 .press {
-  background: var(--cream-100);
+  background: var(--paper);
 }
 .dark {
-  background: var(--maroon-900);
-  color: var(--cream-100);
+  background: var(--pink-900);
+  color: var(--paper);
 }
 .head {
   margin-bottom: var(--space-8);
 }
 .dark .head :global(.eyebrow) {
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-2xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .dark .title {
-  color: var(--cream-100);
+  color: var(--paper);
 }
 
 .grid {
@@ -32,7 +32,7 @@
   position: relative;
   border-radius: var(--radius-lg);
   background: var(--white);
-  border: 1px solid var(--cream-300);
+  border: 1px solid var(--line);
   overflow: hidden;
   transition:
     transform var(--dur-med) var(--ease-out),
@@ -43,11 +43,11 @@
   border-color: rgb(255 255 255 / 0.1);
 }
 .card::before {
-  /* yellow sweep on hover */
+  /* pink sweep on hover */
   content: "";
   position: absolute;
   inset: 0;
-  background: var(--yellow-500);
+  background: var(--pink-600);
   transform: translateY(101%);
   transition: transform var(--dur-med) var(--ease-out);
 }
@@ -68,7 +68,7 @@
   transition: color var(--dur-fast);
 }
 .card:hover .link {
-  color: var(--maroon-900);
+  color: var(--white);
 }
 .top {
   display: flex;
@@ -80,13 +80,13 @@
   text-transform: uppercase;
 }
 .outlet {
-  color: var(--maroon-600);
+  color: var(--pink-600);
 }
 .dark .outlet {
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .card:hover .outlet {
-  color: var(--maroon-800);
+  color: var(--white);
 }
 .top time {
   opacity: 0.6;

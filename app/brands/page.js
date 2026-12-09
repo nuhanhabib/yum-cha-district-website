@@ -2,6 +2,7 @@ import Link from "next/link";
 import DishArt from "@/components/DishArt";
 import Press from "@/components/press/Press";
 import Ticker from "@/components/Ticker";
+import BrandPattern from "@/components/BrandPattern";
 import { menu } from "@/data/menu";
 import { news } from "@/data/news";
 import site from "@/lib/site";
@@ -21,12 +22,13 @@ export default function BrandsPage() {
   return (
     <>
       <section className={styles.hero}>
-        <div className="container">
+        <BrandPattern tone="pink" position="center" />
+        <div className="container above-pattern">
           <span className={`eyebrow ${styles.eyebrow}`}>Our brands</span>
           <h1 className={styles.title}>
             One family.
             <br />
-            <span className="text-yellow">Two love affairs.</span>
+            <span className="text-hi">Two love affairs.</span>
           </h1>
         </div>
       </section>
@@ -85,7 +87,7 @@ export default function BrandsPage() {
         </article>
       </section>
 
-      <Ticker variant="yellow" items={["Yum Cha District", "Since 2017", "Mamagocho", "Since 2024", "Made in Dhaka"]} />
+      <Ticker variant="light" items={["Yum Cha District", "Since 2017", "Mamagocho", "Since 2024", "Made in Dhaka"]} />
 
       <Press items={news} title="What people are saying" id="press" />
     </>

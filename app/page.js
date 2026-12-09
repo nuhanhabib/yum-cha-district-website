@@ -1,3 +1,4 @@
+import Welcome from "@/components/home/Welcome";
 import Hero from "@/components/home/Hero";
 import About from "@/components/home/About";
 import Signatures from "@/components/home/Signatures";
@@ -12,8 +13,9 @@ import { news } from "@/data/news";
 export default function Home() {
   return (
     <>
+      <Welcome />
       <Hero />
-      <Ticker variant="yellow" speed={36} />
+      <Ticker variant="light" speed={36} />
       <About />
       <Signatures />
       <Moods />

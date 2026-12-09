@@ -5,6 +5,7 @@ import { animate, motion, useInView } from "framer-motion";
 import Reveal from "@/components/Reveal";
 import { menu, categories } from "@/data/menu";
 import site from "@/lib/site";
+import BrandPattern from "@/components/BrandPattern";
 import styles from "./About.module.css";
 
 const statement = "A modern take on Chinese tea houses.";
@@ -39,6 +40,7 @@ export default function About() {
 
   return (
     <section id="about" className={`section ${styles.about}`}>
+      <BrandPattern tone="light" position="right" />
       <div className={`container ${styles.grid}`}>
         <div>
           <span className="eyebrow">About us</span>

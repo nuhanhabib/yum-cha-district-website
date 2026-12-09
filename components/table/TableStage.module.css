@@ -17,7 +17,7 @@
     inset 0 0 0 10px #5e3920,
     inset 0 0 0 14px rgb(255 255 255 / 0.08),
     inset 0 -24px 50px rgb(0 0 0 / 0.3),
-    0 40px 70px rgb(36 6 11 / 0.45);
+    0 40px 70px rgb(59 13 34 / 0.45);
 }
 /* lazy susan in the middle */
 .table::before {
@@ -50,8 +50,8 @@
   width: 7%;
   height: 80%;
   border-radius: 4px;
-  background: var(--maroon-900);
-  box-shadow: 4px 0 0 var(--maroon-900);
+  background: var(--pink-900);
+  box-shadow: 4px 0 0 var(--pink-900);
   transform: rotate(8deg);
 }
 
@@ -63,7 +63,7 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: var(--cream-100);
+  color: var(--paper);
 }
 .empty span {
   font-size: 40px;
@@ -114,7 +114,7 @@
   place-items: center;
   border-radius: 50%;
   background: rgb(61 10 18 / 0.55);
-  color: var(--yellow-500);
+  color: var(--hi);
   font-size: 2rem;
   font-weight: 800;
 }
@@ -129,11 +129,11 @@
   display: grid;
   place-items: center;
   border-radius: var(--radius-pill);
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--hi);
+  color: var(--pink-900);
   font-weight: 800;
   font-size: var(--fs-sm);
-  box-shadow: 0 0 0 3px var(--maroon-900);
+  box-shadow: 0 0 0 3px var(--pink-900);
 }
 .name {
   position: absolute;
@@ -142,8 +142,8 @@
   transform: translateX(-50%);
   padding: 2px 8px;
   border-radius: var(--radius-pill);
-  background: rgb(36 6 11 / 0.8);
-  color: var(--cream-100);
+  background: rgb(59 13 34 / 0.8);
+  color: var(--paper);
   font-size: 10px;
   font-weight: 700;
   white-space: nowrap;

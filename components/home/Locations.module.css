@@ -1,5 +1,5 @@
 .locations {
-  background: var(--cream-200);
+  background: var(--blush);
 }
 .head {
   display: flex;
@@ -11,7 +11,7 @@
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-2xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .hours {
   display: grid;
@@ -19,8 +19,8 @@
   min-width: 300px;
   padding: var(--space-6);
   border-radius: var(--radius-md);
-  background: var(--cream-100);
-  border: 2px dashed var(--maroon-600);
+  background: var(--paper);
+  border: 2px dashed var(--pink-600);
 }
 .hours div {
   display: flex;
@@ -29,7 +29,7 @@
   font-size: var(--fs-sm);
 }
 .hours strong {
-  color: var(--maroon-700);
+  color: var(--pink-700);
 }
 .hours small {
   font-size: var(--fs-xs);
@@ -46,8 +46,8 @@
   overflow: hidden;
   padding: var(--space-8);
   border-radius: var(--radius-lg);
-  background: var(--maroon-800);
-  color: var(--cream-100);
+  background: var(--pink-800);
+  color: var(--paper);
   box-shadow: var(--shadow-md);
   transition: transform var(--dur-med) var(--ease-out);
 }
@@ -55,7 +55,7 @@
   transform: translateY(-6px);
 }
 .card:nth-child(2) {
-  background: var(--maroon-900);
+  background: var(--pink-900);
 }
 .cardTop {
   display: flex;
@@ -66,14 +66,14 @@
 .no {
   font-family: var(--font-display);
   font-size: var(--fs-lg);
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .name {
   position: relative;
   z-index: 1;
   margin-top: var(--space-6);
   font-size: clamp(2.4rem, 1.6rem + 3vw, 4rem);
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .address {
   position: relative;
@@ -104,7 +104,7 @@
   margin-top: var(--space-4);
   font-size: var(--fs-sm);
   font-weight: 700;
-  border-bottom: 1px solid var(--yellow-500);
+  border-bottom: 1px solid var(--hi);
 }
 .bigName {
   position: absolute;
@@ -115,7 +115,7 @@
   line-height: 1;
   text-transform: uppercase;
   color: transparent;
-  -webkit-text-stroke: 1px rgb(255 199 44 / 0.15);
+  -webkit-text-stroke: 1px rgb(255 255 255 / 0.15);
   pointer-events: none;
 }
 
@@ -160,7 +160,7 @@
 }
 .note a {
   font-weight: 700;
-  color: var(--maroon-700);
+  color: var(--pink-700);
   border-bottom: 1px solid currentColor;
 }
 

@@ -17,7 +17,7 @@
 .tabs button {
   padding: 8px 14px;
   border-radius: var(--radius-pill);
-  border: 2px solid var(--cream-300);
+  border: 2px solid var(--line);
   background: var(--white);
   font-size: var(--fs-xs);
   font-weight: 800;
@@ -26,25 +26,25 @@
   transition: all var(--dur-fast);
 }
 .tabs button:hover {
-  border-color: var(--maroon-600);
+  border-color: var(--pink-600);
 }
 .tabs .on {
-  background: var(--maroon-800);
-  border-color: var(--maroon-800);
-  color: var(--yellow-500);
+  background: var(--pink-800);
+  border-color: var(--pink-800);
+  color: var(--hi);
 }
 .search {
   height: 42px;
   min-width: 220px;
   padding: 0 var(--space-4);
   border-radius: var(--radius-pill);
-  border: 2px solid var(--cream-300);
+  border: 2px solid var(--line);
   background: var(--white);
   font: inherit;
   outline: none;
 }
 .search:focus {
-  border-color: var(--maroon-600);
+  border-color: var(--pink-600);
 }
 
 .grid {
@@ -73,8 +73,8 @@
   transform: translateY(-4px);
 }
 .picked {
-  border-color: var(--yellow-500);
-  background: #fffaf0;
+  border-color: var(--pink-500);
+  background: var(--pink-100);
 }
 .art {
   position: relative;
@@ -102,8 +102,8 @@
   display: grid;
   place-items: center;
   border-radius: var(--radius-pill);
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--pink-600);
+  color: var(--white);
   font-weight: 800;
   font-size: var(--fs-sm);
   box-shadow: 0 0 0 3px var(--white);
@@ -120,7 +120,7 @@
 .price {
   margin-top: 2px;
   font-family: var(--font-display);
-  color: var(--maroon-700);
+  color: var(--pink-700);
 }
 .price small {
   font-family: var(--font-body);
@@ -132,8 +132,8 @@
   width: 100%;
   min-height: 36px;
   border-radius: var(--radius-pill);
-  background: var(--maroon-800);
-  color: var(--yellow-500);
+  background: var(--pink-800);
+  color: var(--hi);
   font-size: var(--fs-xs);
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -141,7 +141,7 @@
   transition: background var(--dur-fast);
 }
 .add:hover {
-  background: var(--maroon-600);
+  background: var(--pink-600);
 }
 .ctl {
   display: flex;
@@ -152,19 +152,19 @@
   margin-top: var(--space-3);
   padding: 0 4px;
   border-radius: var(--radius-pill);
-  background: var(--yellow-500);
+  background: var(--pink-100);
 }
 .ctl button {
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: var(--maroon-800);
-  color: var(--yellow-500);
+  background: var(--pink-800);
+  color: var(--hi);
   font-weight: 800;
 }
 .ctl span {
   font-weight: 800;
-  color: var(--maroon-900);
+  color: var(--pink-600);
 }
 .none {
   grid-column: 1 / -1;

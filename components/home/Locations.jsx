@@ -13,7 +13,7 @@ export default function Locations() {
             <h2 className={styles.title}>
               Come hungry.
               <br />
-              <span className="text-maroon">Leave happy.</span>
+              <span className="text-pink">Leave happy.</span>
             </h2>
           </div>
           <div className={styles.hours}>

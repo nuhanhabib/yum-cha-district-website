@@ -3,22 +3,22 @@
   overflow: hidden;
   min-height: 100svh;
   padding: calc(var(--nav-h) + var(--ticker-h) + var(--space-12)) 0 var(--space-24);
-  background: linear-gradient(180deg, var(--maroon-900) 0, var(--maroon-900) 420px, var(--cream-100) 420px);
+  background: linear-gradient(180deg, var(--pink-700) 0, var(--pink-700) 420px, var(--blush) 420px);
 }
 .head {
   position: relative;
   z-index: 1;
   margin-bottom: var(--space-8);
-  color: var(--cream-100);
+  color: var(--paper);
 }
 .eyebrow {
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-hero);
-  color: var(--cream-100);
-  text-shadow: 0 6px 0 var(--maroon-950);
+  color: var(--paper);
+  text-shadow: 0 4px 0 rgb(59 13 34 / 0.22);
 }
 .sub {
   max-width: 60ch;
@@ -29,6 +29,12 @@
   position: relative;
   z-index: 1;
 }
+.patternBand {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 420px;
+  overflow: hidden;
+}
 .bg {
   position: absolute;
   top: 60px;
@@ -36,7 +42,7 @@
   font-family: serif;
   font-size: clamp(10rem, 28vw, 24rem);
   line-height: 1;
-  color: rgb(255 199 44 / 0.06);
+  color: rgb(255 255 255 / 0.06);
   pointer-events: none;
   user-select: none;
 }

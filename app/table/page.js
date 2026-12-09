@@ -1,5 +1,6 @@
 import TableBuilder from "@/components/table/TableBuilder";
 import { getMenu } from "@/lib/menu";
+import BrandPattern from "@/components/BrandPattern";
 import styles from "./table.module.css";
 
 export const metadata = {
@@ -13,10 +14,11 @@ export default async function TablePage() {
   return (
     <>
       <section className={styles.hero}>
-        <div className="container">
+        <BrandPattern tone="pink" position="right" />
+        <div className="container above-pattern">
           <span className={`eyebrow ${styles.eyebrow}`}>Plan your visit</span>
           <h1 className={styles.title}>
-            Set your own <span className="text-yellow">table.</span>
+            Set your own <span className="text-hi">table.</span>
           </h1>
           <p className={styles.sub}>
             Pick your dishes, tell us how many are coming and see the total. When it looks right, call or send the list to

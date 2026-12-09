@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import site from "@/lib/site";
 import Ticker from "./Ticker";
-import Wordmark from "./Wordmark";
+import Logo from "./Logo";
 import styles from "./Navbar.module.css";
 
 export default function Navbar() {
@@ -41,7 +41,7 @@ export default function Navbar() {
       <nav className={styles.bar} aria-label="Main">
         <div className={`container ${styles.inner}`}>
           <Link href="/" className={styles.brand} aria-label={`${site.name} home`}>
-            <Wordmark />
+            <Logo layout="horizontal" height={46} priority />
           </Link>
 
           <ul className={styles.links}>

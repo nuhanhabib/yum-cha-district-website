@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
+import BrandPattern from "@/components/BrandPattern";
 import styles from "./Moods.module.css";
 
 const moods = [
@@ -10,35 +11,35 @@ const moods = [
     title: "Lunch dim sum",
     when: "Sat – Thu · from 12 PM",
     text: "Baskets of hargao, sui mai and cheung fun with a pot of tea. The classic way to yum cha.",
-    tone: "#9b1b30",
+    tone: "#d8447d",
   },
   {
     glyph: "家",
     title: "Family table",
     when: "Every day",
     text: "Long tables, shared plates and everyone reaching across. Bring the whole family — we have room.",
-    tone: "#7a1426",
+    tone: "#eb3e74",
   },
   {
     glyph: "辣",
     title: "Spice night",
     when: "For the brave",
     text: "Naga prawn, YCD special fried rice, wontons in chili oil. Our heat is real — order a cold drink first.",
-    tone: "#b8253c",
+    tone: "#e0336f",
   },
   {
     glyph: "茶",
     title: "Tea & talk",
     when: "Afternoons",
     text: "Thai milk iced tea, lychee or apple-mint iced tea and something crispy to share. Stay a while.",
-    tone: "#5a0f1c",
+    tone: "#c64479",
   },
   {
     glyph: "夜",
     title: "Late bites",
     when: "Kitchen till 10:30 PM",
     text: "Dinner after work, a last plate of dumplings, sweet sesame crisps to finish. We keep the wok hot.",
-    tone: "#3d0a12",
+    tone: "#9e2a5a",
   },
 ];
 
@@ -47,11 +48,12 @@ export default function Moods() {
 
   return (
     <section className={`section ${styles.moods}`}>
+      <BrandPattern tone="pink" position="right" />
       <div className="container">
         <div className={styles.head}>
-          <span className={`eyebrow ${styles.eyebrow}`}>At Yam Cha</span>
+          <span className={`eyebrow ${styles.eyebrow}`}>At Yum Cha</span>
           <h2 className={styles.title}>
-            Every visit has a <span className="text-yellow">mood.</span>
+            Every visit has a <span className="text-hi">mood.</span>
           </h2>
         </div>
 
