@@ -5,6 +5,8 @@ import Moods from "@/components/home/Moods";
 import FireSteam from "@/components/home/FireSteam";
 import Locations from "@/components/home/Locations";
 import Ticker from "@/components/Ticker";
+import Press from "@/components/press/Press";
+import { news } from "@/data/news";
 
 export default function Home() {
   return (
@@ -15,6 +17,7 @@ export default function Home() {
       <Signatures />
       <Moods />
       <FireSteam />
+      <Press items={news.filter((n) => n.brand === "ycd")} dark />
       <Locations />
     </>
   );
