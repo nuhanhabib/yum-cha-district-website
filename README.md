@@ -43,7 +43,7 @@ public/images/       Dish + interior photography
 - [x] Part 2 — Home page sections (hero, signatures, about, locations)
 - [x] Part 3 — Menu (flip-book menu + full filterable menu)
 - [x] Part 4 — "Set your table" plate builder
-- [ ] Part 5 — Brands & news
+- [x] Part 5 — Brands & news
 - [ ] Part 6 — Customer accounts & profile
 - [ ] Part 7 — Admin dashboard (menu, branches, hours, news)
 - [ ] Part 8 — Polish, SEO, performance, deploy
