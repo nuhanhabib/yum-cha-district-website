@@ -54,4 +54,14 @@ Opening hours and the last seating time are in `lib/site.js` and `lib/booking.js
 - [x] Part 4 — "Set your table" plate builder
 - [x] Part 5 — Brands & news
 - [x] Part 6 — Table booking form
-- [ ] Part 7 — Polish, SEO, performance, deploy
+- [x] Part 7 — Sitemap, robots, favicon, deploy setup
+
+## Deploying to Vercel
+
+1. Run `npm run images` once, then commit `public/images/dishes/` and `data/dish-images.js`.
+2. Check it builds: `npm run build`.
+3. Push to GitHub, then on vercel.com: **Add New → Project → import this repo**. The defaults are fine.
+4. Under **Settings → Environment Variables** add the values from `.env.example`:
+   `NEXT_PUBLIC_SITE_URL` (your live URL), `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`,
+   `BOOKING_EMAIL_TO`, `BOOKING_EMAIL_FROM`. Redeploy after adding them.
+5. Make a test booking on the live site and check the email arrives.
