@@ -4,15 +4,15 @@
 }
 .h1 {
   font-size: var(--fs-hero);
-  color: var(--maroon-800);
+  color: var(--pink-800);
   margin: var(--space-3) 0 var(--space-8);
 }
 .h2 {
   font-size: var(--fs-xl);
-  color: var(--maroon-700);
+  color: var(--pink-700);
   margin: var(--space-12) 0 var(--space-4);
   padding-bottom: var(--space-2);
-  border-bottom: 2px solid var(--cream-300);
+  border-bottom: 2px solid var(--line);
 }
 .swatches {
   display: grid;
@@ -44,7 +44,7 @@
 .darkBox {
   padding: var(--space-6);
   border-radius: var(--radius-lg);
-  background: var(--maroon-900);
+  background: var(--pink-900);
 }
 .sample {
   list-style: none;
@@ -55,8 +55,8 @@
   display: flex;
   justify-content: space-between;
   padding: var(--space-3) 0;
-  border-bottom: 1px dashed var(--cream-300);
+  border-bottom: 1px dashed var(--line);
 }
 .sample strong {
-  color: var(--maroon-700);
+  color: var(--pink-700);
 }

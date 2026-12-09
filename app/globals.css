@@ -1,31 +1,34 @@
 /* ==========================================================
-   Yam Cha — design system
-   Deep maroon + wok-fire yellow, cream paper, a touch of brand pink
+   Yum Cha District — design system
+   Brand pink + white, ink black lettering (from the logo),
+   tone-on-tone pattern taken from the logo symbol
    ========================================================== */
 
 :root {
-  /* Colour */
-  --maroon-950: #24060b;
-  --maroon-900: #3d0a12;
-  --maroon-800: #5a0f1c;
-  --maroon-700: #7a1426;
-  --maroon-600: #9b1b30;
-  --maroon-500: #b8253c;
+  /* Colour — pink scale (dark → light) */
+  --pink-950: #3b0d22; /* shadows */
+  --pink-900: #b8336a; /* deepest section background */
+  --pink-800: #c64479; /* brand pattern pink */
+  --pink-700: #d8447d; /* brand background pink */
+  --pink-600: #d42a66; /* pink text / buttons on white */
+  --pink-500: #eb3e74; /* logo pink */
+  --pink-200: #ffd3e3;
+  --pink-100: #fff0f5;
 
-  --yellow-500: #ffc72c;
-  --yellow-400: #ffd45c;
-  --yellow-200: #ffe9a8;
+  /* highlight colour used on pink backgrounds */
+  --hi: #ffffff;
+  --hi-soft: #fff0f5;
+  --hi-tint: #ffd6e5;
 
-  --cream-100: #fbf6ee;
-  --cream-200: #f5eadb;
-  --cream-300: #e9d8c1;
-  --plate: #d9c3a5;
+  --paper: #ffffff;
+  --blush: #fdf1f5;
+  --line: #f1d7e1;
+  --plate: #f4e6ec;
+  --mist: #f6f6f6; /* pattern grey on white */
+  --gold: #c9a86a; /* thin frame lines, as on the shopfront sign */
 
-  --pink-500: #e2367e; /* logo pink — accents only */
-  --teal-300: #7fd1c7; /* shopfront teal — tiny accents */
-
-  --ink: #1e0a0e;
-  --ink-soft: #5b4146;
+  --ink: #141414; /* logo lettering */
+  --ink-soft: #5d5459;
   --white: #ffffff;
 
   /* Type */
@@ -57,9 +60,9 @@
   --radius-lg: 24px;
   --radius-pill: 999px;
 
-  --shadow-sm: 0 2px 8px rgb(36 6 11 / 0.08);
-  --shadow-md: 0 12px 30px rgb(36 6 11 / 0.14);
-  --shadow-lg: 0 30px 60px rgb(36 6 11 / 0.25);
+  --shadow-sm: 0 2px 8px rgb(59 13 34 / 0.08);
+  --shadow-md: 0 12px 30px rgb(59 13 34 / 0.14);
+  --shadow-lg: 0 30px 60px rgb(59 13 34 / 0.25);
 
   --container: 1240px;
   --nav-h: 72px;
@@ -90,7 +93,7 @@ body {
   font-size: var(--fs-md);
   line-height: 1.6;
   color: var(--ink);
-  background: var(--cream-100);
+  background: var(--paper);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -126,11 +129,11 @@ p {
   margin: 0;
 }
 ::selection {
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--pink-500);
+  color: var(--white);
 }
 :focus-visible {
-  outline: 3px solid var(--yellow-500);
+  outline: 3px solid var(--hi);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -141,7 +144,14 @@ p {
   margin-inline: auto;
 }
 .section {
+  position: relative;
   padding-block: var(--space-24);
+}
+/* content sits above a section's BrandPattern */
+.section > .container,
+.above-pattern {
+  position: relative;
+  z-index: 1;
 }
 .bn {
   font-family: var(--font-bn);
@@ -167,7 +177,7 @@ p {
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--maroon-600);
+  color: var(--pink-600);
 }
 .eyebrow::before {
   content: "";
@@ -181,11 +191,13 @@ p {
   text-transform: uppercase;
   line-height: 0.92;
 }
-.text-yellow {
-  color: var(--yellow-500);
+/* emphasis word in a headline: black brush ink on pink, pink on white */
+.text-hi {
+  color: var(--ink);
+  text-shadow: none;
 }
-.text-maroon {
-  color: var(--maroon-700);
+.text-pink {
+  color: var(--pink-600);
 }
 
 /* Outlined giant text, like the "WOK HEI" band in the reference */
@@ -193,7 +205,7 @@ p {
   font-family: var(--font-display);
   text-transform: uppercase;
   color: transparent;
-  -webkit-text-stroke: 1.5px var(--maroon-600);
+  -webkit-text-stroke: 1.5px var(--pink-600);
 }
 
 /* ---------- Buttons ---------- */
@@ -223,19 +235,27 @@ p {
   transform: translateY(0) scale(0.98);
 }
 .btn-primary {
-  background: var(--yellow-500);
-  color: var(--maroon-900);
-  box-shadow: 0 6px 0 var(--maroon-900);
+  background: var(--ink);
+  color: var(--white);
+  box-shadow: 0 6px 0 var(--pink-900);
 }
 .btn-primary:hover {
-  background: var(--yellow-400);
+  background: #2a2a2a;
 }
 .btn-dark {
-  background: var(--maroon-800);
-  color: var(--cream-100);
+  background: var(--pink-600);
+  color: var(--white);
 }
 .btn-dark:hover {
-  background: var(--maroon-700);
+  background: var(--pink-500);
+}
+.btn-light {
+  background: var(--white);
+  color: var(--pink-600);
+  box-shadow: 0 6px 0 rgb(59 13 34 / 0.35);
+}
+.btn-light:hover {
+  background: var(--pink-100);
 }
 .btn-ghost {
   border: 2px solid currentColor;
@@ -244,7 +264,7 @@ p {
   background: currentColor;
 }
 .btn-ghost:hover > span {
-  color: var(--maroon-900);
+  color: var(--pink-900);
 }
 
 /* ---------- Tags / chips ---------- */
@@ -258,12 +278,12 @@ p {
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  background: var(--cream-200);
-  color: var(--maroon-700);
+  background: var(--blush);
+  color: var(--pink-700);
 }
 .chip-hot {
-  background: var(--maroon-600);
-  color: var(--yellow-200);
+  background: var(--pink-600);
+  color: var(--hi-tint);
 }
 .chip-mild {
   background: #ffe1c2;
@@ -274,24 +294,26 @@ p {
   color: #1e6b35;
 }
 .chip-star {
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--pink-600);
+  color: var(--white);
 }
 
 /* ---------- Ticker / marquee ---------- */
 .ticker {
   position: relative;
+  z-index: 1;
   overflow: hidden;
   height: var(--ticker-h);
   display: flex;
   align-items: center;
-  background: var(--maroon-700);
-  color: var(--cream-100);
+  background: var(--pink-700);
+  color: var(--paper);
   border-block: 1px solid rgb(255 255 255 / 0.08);
 }
-.ticker--yellow {
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+.ticker--light {
+  background: var(--white);
+  color: var(--pink-600);
+  border-color: var(--line);
 }
 .ticker__track {
   display: flex;
@@ -316,10 +338,10 @@ p {
 .ticker__item::after {
   content: "✦";
   font-size: 10px;
-  color: var(--yellow-500);
+  color: var(--hi);
 }
-.ticker--yellow .ticker__item::after {
-  color: var(--maroon-600);
+.ticker--light .ticker__item::after {
+  color: var(--pink-600);
 }
 .ticker--reverse .ticker__track {
   animation-direction: reverse;
