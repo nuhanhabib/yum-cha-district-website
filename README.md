@@ -33,7 +33,9 @@ public/images/       Dish + interior photography
 ## Brand assets
 
 - Put the official logo at `public/brand/logo.svg` (or `.png`).
-- Dish photos go in `public/images/dishes/` named after the dish slug, e.g. `hargao.jpg`, `wonton-in-chili-oil.jpg`.
+- Dish photos are listed in `data/dish-images.js`. Run `npm run images` once to download them all into
+  `public/images/dishes/` (the file is updated to use the local copies). Commit the images after that.
+- To change a photo, replace `public/images/dishes/<slug>.jpg`. Dishes without a photo fall back to an illustration.
 
 ## Roadmap
 
