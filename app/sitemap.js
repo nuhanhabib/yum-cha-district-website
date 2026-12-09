@@ -5,7 +5,6 @@ export default function sitemap() {
     { path: "", priority: 1 },
     { path: "/menu", priority: 0.9 },
     { path: "/book", priority: 0.9 },
-    { path: "/table", priority: 0.6 },
     { path: "/brands", priority: 0.5 },
   ];
   return pages.map((p) => ({
