@@ -179,7 +179,7 @@ export default function Hero() {
                 exit="exit"
                 transition={{ duration: 0.9, ease: [0.65, 0, 0.35, 1] }}
               >
-                <div className={styles.spin}>
+                <div className={dish.image ? undefined : styles.spin}>
                   <DishArt dish={dish} size={420} priority />
                 </div>
               </motion.div>
