@@ -3,6 +3,9 @@ const nextConfig = {
   reactStrictMode: true,
   images: {
     formats: ["image/avif", "image/webp"],
+    // dish photos are served from the restaurant's current image CDN
+    // until `npm run images` copies them into /public
+    remotePatterns: [{ protocol: "https", hostname: "static.wixstatic.com" }],
   },
 };
 

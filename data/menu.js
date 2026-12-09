@@ -2,6 +2,8 @@
 // and by the seed script to fill the database later.
 // price = BDT, VAT inclusive. spice: "mild" | "hot" | null
 
+import { dishImages } from "./dish-images";
+
 export const categories = [
   { id: "appetizers", name: "Appetizers", zh: "点心", blurb: "Dim sum, dumplings & crispy bites" },
   { id: "soups", name: "Soups", zh: "汤", blurb: "Slow broths, warm bowls" },
@@ -14,8 +16,11 @@ export const categories = [
   { id: "desserts", name: "Desserts", zh: "甜", blurb: "Something sweet to finish" },
 ];
 
+const toSlug = (name) =>
+  name.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+
 const d = (category, name, price, opts = {}) => ({
-  slug: name.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, ""),
+  slug: toSlug(name),
   category,
   name,
   price,
@@ -24,7 +29,7 @@ const d = (category, name, price, opts = {}) => ({
   featured: !!opts.featured,
   spice: opts.spice ?? null,
   veg: !!opts.veg,
-  image: opts.image ?? null,
+  image: opts.image ?? dishImages[toSlug(name)] ?? null,
 });
 
 export const menu = [
