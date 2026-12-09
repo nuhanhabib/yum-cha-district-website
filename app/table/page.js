@@ -1,6 +1,5 @@
 import TableBuilder from "@/components/table/TableBuilder";
 import { getMenu } from "@/lib/menu";
-import { getSession } from "@/lib/auth";
 import styles from "./table.module.css";
 
 export const metadata = {
@@ -10,7 +9,6 @@ export const metadata = {
 
 export default async function TablePage() {
   const { categories, items } = await getMenu();
-  const session = await getSession();
 
   return (
     <>
@@ -26,7 +24,7 @@ export default async function TablePage() {
           </p>
         </div>
       </section>
-      <TableBuilder categories={categories} items={items} loggedIn={!!session} />
+      <TableBuilder categories={categories} items={items} />
     </>
   );
 }

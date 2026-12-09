@@ -249,31 +249,6 @@
   text-decoration: underline;
 }
 
-.save {
-  display: grid;
-  gap: 4px;
-  padding-top: var(--space-3);
-  border-top: 1px dashed var(--cream-300);
-  text-align: center;
-}
-.save button,
-.save a {
-  font-size: var(--fs-sm);
-  font-weight: 800;
-  color: var(--maroon-800);
-}
-.save button:disabled {
-  opacity: 0.5;
-  cursor: default;
-}
-.save button:not(:disabled):hover,
-.save a:hover {
-  text-decoration: underline;
-}
-.save small {
-  color: #a5281b;
-}
-
 @media (max-width: 1000px) {
   .panel {
     position: static;

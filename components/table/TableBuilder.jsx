@@ -8,7 +8,7 @@ import TableSummary from "./TableSummary";
 import DishPicker from "./DishPicker";
 import styles from "./TableBuilder.module.css";
 
-export default function TableBuilder({ categories, items, loggedIn = false }) {
+export default function TableBuilder({ categories, items }) {
   const table = useTable(items);
 
   return (
@@ -19,7 +19,7 @@ export default function TableBuilder({ categories, items, loggedIn = false }) {
             <TableStage rows={table.rows} guests={table.guests} onRemove={table.remove} />
             <p className={styles.hint}>Tap a plate on the table to remove one.</p>
           </div>
-          <TableSummary table={table} loggedIn={loggedIn} />
+          <TableSummary table={table} />
         </div>
       </section>
 

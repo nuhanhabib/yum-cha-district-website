@@ -3,7 +3,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import IntroSplash from "@/components/IntroSplash";
 import site from "@/lib/site";
-import { getSession } from "@/lib/auth";
 import "./globals.css";
 
 const anton = Anton({ subsets: ["latin"], weight: "400", variable: "--font-anton", display: "swap" });
@@ -37,10 +36,7 @@ export const viewport = {
 // Runs before paint: hides the intro instantly if it was already shown this session
 const introFlag = `try{if(sessionStorage.getItem("yc-intro-seen")==="1")document.documentElement.dataset.intro="seen"}catch(e){}`;
 
-export default async function RootLayout({ children }) {
-  const session = await getSession();
-  const user = session ? { name: session.name } : null;
-
+export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${anton.variable} ${manrope.variable} ${hind.variable}`} suppressHydrationWarning>
       <head>
@@ -48,7 +44,7 @@ export default async function RootLayout({ children }) {
       </head>
       <body>
         <IntroSplash />
-        <Navbar user={user} />
+        <Navbar />
         <main>{children}</main>
         <Footer />
       </body>

@@ -9,7 +9,7 @@ import Ticker from "./Ticker";
 import Wordmark from "./Wordmark";
 import styles from "./Navbar.module.css";
 
-export default function Navbar({ user }) {
+export default function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -55,15 +55,6 @@ export default function Navbar({ user }) {
           </ul>
 
           <div className={styles.actions}>
-            {user ? (
-              <Link href="/profile" className={styles.account} aria-label="Your profile" title={user.name}>
-                {user.name?.[0]?.toUpperCase() || "•"}
-              </Link>
-            ) : (
-              <Link href="/login" className={styles.signin}>
-                Sign in
-              </Link>
-            )}
             <Link href="/#locations" className={`btn btn-primary ${styles.cta}`}>
               Find a table
             </Link>
@@ -113,9 +104,6 @@ export default function Navbar({ user }) {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.55 }}
             >
-              <Link href={user ? "/profile" : "/login"} className={styles.drawerAccount} onClick={() => setOpen(false)}>
-                {user ? `Your profile · ${user.name}` : "Sign in / Create account"} →
-              </Link>
               {site.branches.map((b) => (
                 <a key={b.id} href={`tel:${b.phone}`} className={styles.drawerCall}>
                   <small>Call {b.name}</small>

@@ -2,20 +2,14 @@
 
 Website for **Yum Cha District** (ইয়াম চা ডিস্ট্রিক্ট), the Pan-Asian dim sum house in Gulshan and Dhanmondi, Dhaka.
 
-Built with **Next.js (App Router)**, **MongoDB (Mongoose)** and **Framer Motion**.
+Built with **Next.js (App Router)** and **Framer Motion**.
 
 ## Getting started
 
 ```bash
 npm install
-cp .env.example .env.local   # add MONGODB_URI and AUTH_SECRET
+cp .env.example .env.local   # email settings for table bookings
 npm run dev
-```
-
-`AUTH_SECRET` signs the login cookie. Generate one with:
-
-```bash
-node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
 
 Open http://localhost:3000.
@@ -31,7 +25,6 @@ app/                 Routes (App Router)
 components/          Navbar, Footer, Ticker, IntroSplash, Wordmark
 data/menu.js         Menu seed data (categories + dishes, BDT incl. VAT)
 lib/site.js          Business info: branches, hours, contact, nav
-lib/db.js            Cached MongoDB connection
 public/brand/        Logo files
 public/images/       Dish + interior photography
 ```
@@ -50,6 +43,5 @@ public/images/       Dish + interior photography
 - [x] Part 3 — Menu (flip-book menu + full filterable menu)
 - [x] Part 4 — "Set your table" plate builder
 - [x] Part 5 — Brands & news
-- [x] Part 6 — Customer accounts & profile
-- [ ] Part 7 — Admin dashboard (menu, branches, hours, news)
-- [ ] Part 8 — Polish, SEO, performance, deploy
+- [x] Part 6 — Table booking form
+- [ ] Part 7 — Polish, SEO, performance, deploy
