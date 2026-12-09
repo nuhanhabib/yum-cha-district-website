@@ -1,0 +1,122 @@
+.moods {
+  background: var(--maroon-900);
+  color: var(--cream-100);
+}
+.head {
+  margin-bottom: var(--space-12);
+}
+.eyebrow {
+  color: var(--yellow-500);
+}
+.title {
+  margin-top: var(--space-3);
+  font-size: var(--fs-2xl);
+}
+
+.list {
+  display: flex;
+  gap: var(--space-3);
+  height: 460px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.card {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  background:
+    radial-gradient(circle at 70% 20%, rgb(255 199 44 / 0.18), transparent 50%),
+    linear-gradient(170deg, var(--tone), var(--maroon-950));
+  border: 1px solid rgb(255 255 255 / 0.08);
+}
+.open {
+  flex-grow: 3.2;
+}
+.glyph {
+  position: absolute;
+  right: -0.1em;
+  top: -0.12em;
+  font-family: serif;
+  font-size: 260px;
+  line-height: 1;
+  color: rgb(255 199 44 / 0.12);
+  transition:
+    color var(--dur-med),
+    transform var(--dur-slow) var(--ease-out);
+}
+.open .glyph {
+  color: rgb(255 199 44 / 0.3);
+  transform: rotate(-6deg) scale(1.05);
+}
+.index {
+  position: absolute;
+  top: var(--space-6);
+  left: var(--space-6);
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  color: var(--yellow-500);
+}
+.body {
+  position: absolute;
+  left: var(--space-6);
+  right: var(--space-6);
+  bottom: var(--space-6);
+}
+.when {
+  display: inline-block;
+  margin-bottom: var(--space-2);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--yellow-500);
+  color: var(--maroon-900);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.body h3 {
+  font-size: clamp(1.4rem, 1rem + 1.2vw, 2.4rem);
+  white-space: nowrap;
+}
+.body p {
+  max-width: 36ch;
+  margin-top: var(--space-2);
+  font-size: var(--fs-sm);
+  opacity: 0.85;
+}
+.card:not(.open) .body p {
+  pointer-events: none;
+}
+.card:not(.open) .body h3 {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 1.6rem;
+}
+.card:not(.open) .when {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .list {
+    flex-direction: column;
+    height: auto;
+  }
+  .card {
+    min-height: 84px;
+  }
+  .open {
+    min-height: 300px;
+  }
+  .card:not(.open) .body h3 {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+  .glyph {
+    font-size: 180px;
+  }
+}
