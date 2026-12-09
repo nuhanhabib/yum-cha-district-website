@@ -1,4 +1,4 @@
-# Yam Cha — Yum Cha District website
+# Yum Cha District — website
 
 Website for **Yum Cha District** (ইয়াম চা ডিস্ট্রিক্ট), the Pan-Asian dim sum house in Gulshan and Dhanmondi, Dhaka.
 
@@ -41,7 +41,11 @@ Opening hours and the last seating time are in `lib/site.js` and `lib/booking.js
 
 ## Brand assets
 
-- Put the official logo at `public/brand/logo.svg` (or `.png`).
+- The official logo lives in `public/brand/` as SVG: `logo-color.svg` (on white), `logo-pinkwhite.svg`
+  (on dark), `logo-white.svg` (on pink), horizontal versions `logo-h-*.svg`, and the symbol alone.
+  Use the `<Logo />` component rather than linking files directly.
+- The tone-on-tone background is the logo symbol enlarged (`<BrandPattern />`), as on the packaging.
+- `public/og.png` is the image shown when the site is shared on social media.
 - Dish photos are listed in `data/dish-images.js`. Run `npm run images` once to download them all into
   `public/images/dishes/` (the file is updated to use the local copies). Commit the images after that.
 - To change a photo, replace `public/images/dishes/<slug>.jpg`. Dishes without a photo fall back to an illustration.

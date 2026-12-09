@@ -1,6 +1,6 @@
 .top {
   padding-bottom: var(--space-12);
-  background: linear-gradient(180deg, var(--maroon-800) 0%, var(--maroon-800) 70%, var(--cream-100) 70%);
+  background: linear-gradient(180deg, var(--pink-800) 0%, var(--pink-800) 70%, var(--paper) 70%);
 }
 .grid {
   display: grid;
@@ -30,7 +30,7 @@
     gap: var(--space-8);
   }
   .top {
-    background: linear-gradient(180deg, var(--maroon-800) 0%, var(--maroon-800) 40%, var(--cream-100) 40%);
+    background: linear-gradient(180deg, var(--pink-800) 0%, var(--pink-800) 40%, var(--paper) 40%);
   }
   .float {
     position: fixed;
@@ -44,8 +44,8 @@
     gap: var(--space-4);
     padding: 14px 20px;
     border-radius: var(--radius-pill);
-    background: var(--maroon-900);
-    color: var(--cream-100);
+    background: var(--pink-900);
+    color: var(--paper);
     font-size: var(--fs-sm);
     font-weight: 700;
     box-shadow: var(--shadow-lg);
@@ -54,6 +54,6 @@
     font-family: var(--font-display);
     font-weight: 400;
     font-size: 1.2rem;
-    color: var(--yellow-500);
+    color: var(--hi);
   }
 }

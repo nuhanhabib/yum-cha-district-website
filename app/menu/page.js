@@ -1,6 +1,7 @@
 import FlipBook from "@/components/menu/FlipBook";
 import FullMenu from "@/components/menu/FullMenu";
 import Ticker from "@/components/Ticker";
+import BrandPattern from "@/components/BrandPattern";
 import { getMenu } from "@/lib/menu";
 import site from "@/lib/site";
 import styles from "./menu.module.css";
@@ -16,16 +17,17 @@ export default async function MenuPage() {
   return (
     <>
       <section className={styles.hero}>
-        <div className={`container ${styles.head}`}>
+        <BrandPattern tone="pink" position="top" />
+        <div className={`container above-pattern ${styles.head}`}>
           <span className={`eyebrow ${styles.eyebrow}`}>The menu</span>
           <h1 className={styles.title}>
-            Open the <span className="text-yellow">book.</span>
+            Open the <span className="text-hi">book.</span>
           </h1>
           <p className={styles.sub}>
             Flip through our chapters — or scroll down to search everything. {site.vatNote}
           </p>
         </div>
-        <div className="container">
+        <div className="container above-pattern">
           <FlipBook categories={categories} items={items} />
         </div>
         <span className={styles.bgWord} aria-hidden="true">
@@ -34,7 +36,7 @@ export default async function MenuPage() {
       </section>
 
       <Ticker
-        variant="yellow"
+        variant="light"
         items={["Browse everything", "Search by name", "Filter by heat", "Veg options", "Signatures marked ★"]}
       />
 

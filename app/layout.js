@@ -26,11 +26,12 @@ export const metadata = {
     description: site.description,
     type: "website",
     locale: "en_BD",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: site.fullName }],
   },
 };
 
 export const viewport = {
-  themeColor: "#3d0a12",
+  themeColor: "#d8447d",
 };
 
 // Runs before paint: hides the intro instantly if it was already shown this session

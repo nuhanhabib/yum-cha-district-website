@@ -3,7 +3,7 @@
   grid-template-columns: 1.25fr 1fr;
   overflow: hidden;
   border-radius: var(--radius-lg);
-  background: var(--cream-100);
+  background: var(--paper);
   box-shadow: var(--shadow-lg);
 }
 .hp {
@@ -21,9 +21,9 @@
   align-content: start;
   padding: var(--space-8);
   background:
-    radial-gradient(circle at 90% 0%, rgb(255 199 44 / 0.14), transparent 40%),
-    linear-gradient(170deg, var(--maroon-800), var(--maroon-900));
-  color: var(--cream-100);
+    radial-gradient(circle at 90% 0%, rgb(255 255 255 / 0.14), transparent 40%),
+    linear-gradient(170deg, var(--pink-800), var(--pink-900));
+  color: var(--paper);
 }
 .block {
   display: grid;
@@ -35,7 +35,7 @@
   font-weight: 800;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 
 .toggle {
@@ -59,13 +59,13 @@
   z-index: 1;
 }
 .toggle .on {
-  color: var(--maroon-900);
+  color: var(--pink-900);
 }
 .pill {
   position: absolute;
   inset: 0;
   border-radius: var(--radius-pill);
-  background: var(--yellow-500);
+  background: var(--hi);
 }
 
 .guests {
@@ -83,9 +83,9 @@
   transition: background var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast);
 }
 .guests button:hover:not(:disabled) {
-  background: var(--yellow-500);
-  border-color: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--hi);
+  border-color: var(--hi);
+  color: var(--pink-900);
 }
 .guests button:disabled {
   opacity: 0.3;
@@ -104,7 +104,7 @@
   font-weight: 600;
 }
 .hint a {
-  color: var(--yellow-500);
+  color: var(--hi);
   font-weight: 700;
 }
 
@@ -115,7 +115,7 @@
   padding-bottom: 6px;
   scroll-snap-type: x proximity;
   scrollbar-width: thin;
-  scrollbar-color: rgb(255 199 44 / 0.4) transparent;
+  scrollbar-color: rgb(255 255 255 / 0.4) transparent;
 }
 .dates button {
   flex: 0 0 auto;
@@ -130,7 +130,7 @@
   transition: all var(--dur-fast);
 }
 .dates button:hover {
-  border-color: rgb(255 199 44 / 0.6);
+  border-color: rgb(255 255 255 / 0.6);
 }
 .dates b {
   font-size: var(--fs-sm);
@@ -140,9 +140,9 @@
   opacity: 0.7;
 }
 .dates .dateOn {
-  background: var(--yellow-500);
-  border-color: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--hi);
+  border-color: var(--hi);
+  color: var(--pink-900);
 }
 .dates .dateOn span {
   opacity: 0.8;
@@ -182,9 +182,9 @@
   background: rgb(255 255 255 / 0.18);
 }
 .slots .slotOn {
-  background: var(--yellow-500);
-  color: var(--maroon-900);
-  box-shadow: 0 0 0 3px rgb(255 199 44 / 0.3);
+  background: var(--hi);
+  color: var(--pink-900);
+  box-shadow: 0 0 0 3px rgb(255 255 255 / 0.3);
 }
 
 /* ---------- Right: who ---------- */
@@ -196,7 +196,7 @@
 }
 .whoTitle {
   font-size: var(--fs-xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .field {
   display: grid;
@@ -207,21 +207,21 @@
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--maroon-700);
+  color: var(--pink-700);
 }
 .field input {
   height: 50px;
   padding: 0 var(--space-4);
   border-radius: var(--radius-sm);
-  border: 2px solid var(--cream-300);
+  border: 2px solid var(--line);
   background: var(--white);
   font: inherit;
   outline: none;
   transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
 }
 .field input:focus {
-  border-color: var(--maroon-600);
-  box-shadow: 0 0 0 4px rgb(155 27 48 / 0.12);
+  border-color: var(--pink-600);
+  box-shadow: 0 0 0 4px rgb(212 42 102 / 0.12);
 }
 .bad input {
   border-color: #c0392b;
@@ -255,15 +255,15 @@
   gap: 6px;
   padding: var(--space-4);
   border-radius: var(--radius-md);
-  background: var(--cream-200);
-  border: 2px dashed var(--maroon-600);
+  background: var(--blush);
+  border: 2px dashed var(--pink-600);
   font-size: var(--fs-sm);
   font-weight: 700;
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .summary span::before {
   content: "• ";
-  color: var(--maroon-500);
+  color: var(--pink-500);
 }
 .submit {
   width: 100%;
@@ -291,17 +291,17 @@
 .check {
   width: 84px;
   height: 84px;
-  stroke: var(--maroon-600);
+  stroke: var(--pink-600);
 }
 .success h3 {
   font-size: var(--fs-2xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 .ref {
   padding: 6px 16px;
   border-radius: var(--radius-pill);
-  background: var(--yellow-500);
-  color: var(--maroon-900);
+  background: var(--pink-100);
+  color: var(--pink-600);
   font-size: var(--fs-sm);
 }
 .sum {
@@ -315,7 +315,7 @@
 }
 .note a {
   font-weight: 800;
-  color: var(--maroon-700);
+  color: var(--pink-700);
 }
 
 @media (max-width: 900px) {

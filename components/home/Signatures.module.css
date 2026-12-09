@@ -1,7 +1,7 @@
 .wrap {
   position: relative;
   height: 280vh; /* scroll length for the pinned slide */
-  background: var(--cream-200);
+  background: var(--blush);
 }
 .sticky {
   position: sticky;
@@ -23,7 +23,7 @@
   line-height: 1;
   text-transform: uppercase;
   color: transparent;
-  -webkit-text-stroke: 1.5px rgb(155 27 48 / 0.18);
+  -webkit-text-stroke: 1.5px rgb(212 42 102 / 0.18);
   pointer-events: none;
 }
 .head {
@@ -36,7 +36,7 @@
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-2xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }
 
 .track {
@@ -54,8 +54,8 @@
   flex-direction: column;
   padding: var(--space-6);
   border-radius: var(--radius-lg);
-  background: var(--maroon-800);
-  color: var(--cream-100);
+  background: var(--pink-800);
+  color: var(--paper);
   box-shadow: var(--shadow-md);
   transform: rotate(var(--tilt));
   transition:
@@ -67,10 +67,10 @@
   box-shadow: var(--shadow-lg);
 }
 .card:nth-child(3n + 2) {
-  background: var(--maroon-600);
+  background: var(--pink-600);
 }
 .card:nth-child(3n + 3) {
-  background: var(--maroon-900);
+  background: var(--pink-900);
 }
 .num {
   position: absolute;
@@ -79,8 +79,8 @@
   font-family: var(--font-display);
   font-size: 44px;
   line-height: 1;
-  color: var(--yellow-500);
-  text-shadow: 0 3px 0 var(--maroon-950);
+  color: var(--hi);
+  text-shadow: 0 3px 0 var(--pink-950);
 }
 .art {
   display: grid;
@@ -102,7 +102,7 @@
 }
 .info h3 {
   font-size: 1.7rem;
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .info p {
   margin-top: var(--space-2);

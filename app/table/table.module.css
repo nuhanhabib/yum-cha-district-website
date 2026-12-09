@@ -1,15 +1,17 @@
 .hero {
+  position: relative;
+  overflow: hidden;
   padding: calc(var(--nav-h) + var(--ticker-h) + var(--space-12)) 0 var(--space-8);
-  background: var(--maroon-800);
-  color: var(--cream-100);
+  background: var(--pink-800);
+  color: var(--paper);
 }
 .eyebrow {
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-hero);
-  text-shadow: 0 6px 0 var(--maroon-950);
+  text-shadow: 0 4px 0 rgb(59 13 34 / 0.22);
 }
 .sub {
   max-width: 56ch;

@@ -3,9 +3,9 @@
   overflow: hidden;
   padding: calc(var(--nav-h) + var(--ticker-h) + var(--space-12)) 0 var(--space-16);
   background:
-    radial-gradient(circle at 50% 60%, rgb(255 199 44 / 0.12), transparent 50%),
-    linear-gradient(180deg, var(--maroon-900), var(--maroon-800));
-  color: var(--cream-100);
+    radial-gradient(circle at 50% 60%, rgb(255 255 255 / 0.12), transparent 50%),
+    linear-gradient(180deg, var(--pink-900), var(--pink-800));
+  color: var(--paper);
 }
 .head {
   position: relative;
@@ -14,12 +14,12 @@
   margin-bottom: var(--space-12);
 }
 .eyebrow {
-  color: var(--yellow-500);
+  color: var(--hi);
 }
 .title {
   margin-top: var(--space-3);
   font-size: var(--fs-hero);
-  text-shadow: 0 6px 0 var(--maroon-950);
+  text-shadow: 0 4px 0 rgb(59 13 34 / 0.22);
 }
 .sub {
   max-width: 52ch;
@@ -34,7 +34,7 @@
   font-family: serif;
   font-size: clamp(14rem, 40vw, 34rem);
   line-height: 1;
-  color: rgb(255 199 44 / 0.05);
+  color: rgb(255 255 255 / 0.05);
   pointer-events: none;
   user-select: none;
 }
@@ -45,5 +45,5 @@
 .browseHead h2 {
   margin-top: var(--space-3);
   font-size: var(--fs-2xl);
-  color: var(--maroon-800);
+  color: var(--pink-800);
 }

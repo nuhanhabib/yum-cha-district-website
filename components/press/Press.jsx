@@ -1,5 +1,6 @@
 import Reveal from "@/components/Reveal";
 import { news, formatNewsDate } from "@/data/news";
+import BrandPattern from "@/components/BrandPattern";
 import styles from "./Press.module.css";
 
 /** "In the press" strip. Used on the home page (#news) and the brands page. */
@@ -8,6 +9,7 @@ export default function Press({ items = news, title = "In the press", dark = fal
 
   return (
     <section id={id} className={`section ${styles.press} ${dark ? styles.dark : ""}`}>
+      <BrandPattern tone={dark ? "pink" : "light"} position="left" />
       <div className="container">
         <div className={styles.head}>
           <span className="eyebrow">News</span>

@@ -15,8 +15,8 @@ export default function NotFound() {
     >
       <div className="container">
         <span className="eyebrow">404</span>
-        <h1 style={{ fontSize: "var(--fs-hero)", color: "var(--maroon-800)", margin: "1rem 0" }}>
-          This dumpling <span className="text-maroon" style={{ color: "var(--maroon-500)" }}>escaped</span>
+        <h1 style={{ fontSize: "var(--fs-hero)", color: "var(--pink-800)", margin: "1rem 0" }}>
+          This dumpling <span className="text-pink" style={{ color: "var(--pink-500)" }}>escaped</span>
         </h1>
         <p style={{ marginBottom: "2rem", color: "var(--ink-soft)" }}>
           The page you&apos;re looking for isn&apos;t on the menu (yet).
